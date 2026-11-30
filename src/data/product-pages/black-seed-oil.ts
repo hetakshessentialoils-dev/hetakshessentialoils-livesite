@@ -5,7 +5,7 @@ export const landing: ProductLanding = {
   category: "essential-oils",
   categoryName: "Essential Oils",
   headerBgId: "sing-bg-img-2",
-  title: "Black Seed Oil Manufacturer & Bulk Supplier in India",
+  title: "Black Seed Oil Manufacturer & Supplier in India",
   subtitle: "Active Content (Min 1% to 20% Thymoquinone)",
   intro: [
     "Our Black Seed Oil, also known as Kalonji Oil or Nigella sativa Oil, is manufactured in India for wholesale export to the USA and global markets. The oil ranges from brownish-yellow to deep brown and is extracted through cold pressing and CO₂ supercritical methods. Black Seed Extract is also available as a powder with documented thymoquinone concentrations.",
