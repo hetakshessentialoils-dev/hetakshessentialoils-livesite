@@ -94,7 +94,7 @@ export const landing: ProductLanding = {
     heading: "Manufacturers of Black Seed Oil Bulk Supplier In India",
     bgImage: "/assets/images/products/single-product/black-cumin-seed-oil/Black-seed-oil-manufacturers.webp",
     paragraphs: [
-      "Welcome to Hetaksh Essential Oils, India's leading cultivators, manufacturer, producers, suppliers and exporters of Essential Oils, Carrier Oils, Spice Oils, Floral Oils and Hydrosol etc.",
+      "Welcome to <a href="https://hetakshessentialoils.com/">Hetaksh Essential Oils</a>, India's leading cultivators, manufacturer, producers, suppliers and exporters of Essential Oils, Carrier Oils, Spice Oils, Floral Oils and Hydrosol etc.",
       "As a leading Indian Manufacturer & Global Exporter, we offer documented thymoquinone concentrations alongside a wider portfolio of essential, spice, floral, and carrier oils. Applicable products are available in grades complying with supported IP, BP, EP, USP, and JP specifications.",
       "Our major clients include top-ranked nutraceutical, pharmaceutical, flavor & fragrance, oral & personal care, Ayurvedic, and FMCG companies in India and around the globe.",
     ],
