@@ -118,7 +118,7 @@ export const landing: ProductLanding = {
     customers: "We aim to supply our product in bulk and with this in mind, we strive to connect with the major players in the pharmaceutical industry. To us, our customers are the managers and the evangelist of our services and we will ensure the high-end services to them in one go. We will make sure to provide quality products to our services. At last, happy customers means happy Hetaksh!",
   },
   seoTitle: "Black Seed Oil Manufacturer & Supplier from India",
-  seoDescription: "Hetaksh Essential Oils is a leading Black Seed Oil Manufacturer & Bulk Supplier in India, offering oil with up to 20% Thymoquinone to US buyers.",
+  seoDescription: "Hetaksh Essential Oils is a leading Black Seed Oil Manufacturer & Bulk Supplier in India, offering black seed oil with up to 20% Thymoquinone to US buyers.",
 };
 
 export const faqs: FaqItem[] = [
