@@ -115,23 +115,23 @@ export const landing: ProductLanding = {
 
 export const faqs: FaqItem[] = [
   {
-    question: "What are the different saw palmetto specifications you offer?",
-    answer: "We offer Saw Palmetto Extract USP, Saw Palmetto Oil, Saw Palmetto Extract 45%, and Saw Palmetto Extract 25%. As a manufacturer, we provide different specifications for various industry needs.",
+    question: "Who is a reliable Saw Palmetto Oil Manufacturer and Supplier in India?",
+    answer: "Hetaksh Essential Oils is a Saw Palmetto Oil Manufacturer and Supplier in India, offering bulk quantities of Saw Palmetto Oil and Berry Extract for domestic and international buyers.",
   },
   {
-    question: "What certifications do you offer?",
-    answer: "As a supplier, we provide certifications such as ISO, GMP, Halal, Kosher, and other documents as required.",
+    question: "What types of Saw Palmetto Berry Extract are available?",
+    answer: "Saw Palmetto Berry Extract is available in different grades, including 25%, 45%, 85% and USP NF, depending on product specifications and availability.",
   },
   {
-    question: "What extraction process is used for saw palmetto oil?",
-    answer: "Saw palmetto oil is usually extracted using supercritical CO₂ extraction or solvent extraction. We ensure quality and consistency in every bulk order.",
+    question: "Do you supply Saw Palmetto Oil in bulk quantities?",
+    answer: "Yes, Hetaksh Essential Oils supplies bulk Saw Palmetto Oil to nutraceutical, pharmaceutical, cosmetic, and herbal product manufacturers. Bulk packaging options are available based on order requirements.",
   },
   {
-    question: "What are the benefits of saw palmetto oil?",
-    answer: "Saw palmetto oil is commonly used in nutraceutical and personal care products. As a wholesale provider, we supply high-quality oil for different applications.",
+    question: "What is the difference between Saw Palmetto Oil and Saw Palmetto Berry Extract?",
+    answer: "Saw Palmetto Oil is obtained from the berries of Serenoa repens and contains naturally occurring fatty acids. Saw Palmetto Berry Extract is available in standardized forms with specified active constituent levels, depending on the grade.",
   },
   {
-    question: "How should saw palmetto oil be stored?",
-    answer: "Store saw palmetto oil in a tightly sealed container in a cool, dry place away from direct sunlight. Proper storage helps maintain the quality of bulk quantities.",
+    question: "How can I order Saw Palmetto Oil or Berry Extract in bulk from India?",
+    answer: "You can contact Hetaksh Essential Oils through the website enquiry form to request product specifications, pricing, available packaging options, and bulk order details.",
   },
 ];
