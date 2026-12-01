@@ -5,7 +5,7 @@ export const landing: ProductLanding = {
   category: "special-ingredients",
   categoryName: "Special Ingredients",
   headerBgId: "sing-bg-img-4",
-  title: "Saw Palmetto Oil & Extract Manufacturer | Supplier in India",
+  title: "Manufacturer of Saw Palmetto Oil & Extract in India",
   intro: [
     "Saw palmetto oil is obtained from the berries of Serenoa repens and is available for wholesale supply from the USA. The Bulk Saw Palmetto Extract Oil has 85% fatty acid with approximately 32% lauric acid. This yellowish to reddish orange coloured oil can be extracted using the CO2 supercritical extraction process in which it gets a long chain alcohol portion of around 0.15 % to 0.35% and sterols not less than 0.2% Spray drying process is used in the extraction of <b>Saw Palmetto Oil Extract from Wholesale Supplier</b>. The extract is delivered as a powder with purity levels of 45%, 35%, and 25% along with the excipient maltodextrin.",
     "We supply Saw Palmetto Oil and Saw Palmetto Extract in bulk. The oil and powdered extract are distinct products, and the available grades are listed below with their corresponding documentation.",
