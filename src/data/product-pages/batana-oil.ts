@@ -600,23 +600,23 @@ export const htmlPage: ProductPageHtml = {
 
 export const faqs: FaqItem[] = [
   {
-    question: "Can I buy Batana Oil in large quantities?",
-    answer: "Yes, we supply Batana Oil in bulk quantities for manufacturers, wholesalers, and distributors.",
+    question: "Who is a reliable Batana Oil manufacturer in India?",
+    answer: "Hetaksh Essential Oils manufactures and processes Batana Oil in India, offering bulk supply options for cosmetic manufacturers, wholesalers and international buyers.",
   },
   {
-    question: "What packaging options do you offer for Batana Oil?",
-    answer: "We offer Batana Oil in bulk packaging options, including 25 kg HDPE drums and 180 kg HDPE drums.",
+    question: "Do you supply Batana Oil in bulk to the USA?",
+    answer: "Yes, we offer bulk Batana Oil supply for US-based businesses, including cosmetic manufacturers, distributors, wholesalers and personal care brands.",
   },
   {
-    question: "Is your Batana Oil suitable for hair care products?",
-    answer: "Yes, Batana Oil is commonly used in hair oils, hair masks, and other personal care products.",
+    question: "What types of Batana Oil are available for wholesale purchase?",
+    answer: "We offer refined and unrefined Batana Oil in bulk, along with Batana Butter, subject to product availability.",
   },
   {
-    question: "Is your Batana Oil sourced from Honduras?",
-    answer: "Yes, our Batana Oil is sourced from Honduras, which is known as the traditional origin of Batana Oil.",
+    question: "What packaging options are available for bulk Batana Oil?",
+    answer: "Bulk packaging options include 25 kg and 180 kg drums. Buyers can contact our team to confirm packaging specifications and availability.",
   },
   {
-    question: "What forms of Batana Oil do you offer?",
-    answer: "We offer Batana Oil in refined and unrefined liquid forms. As a manufacturer, we also provide Batana Butter in refined and unrefined forms.",
+    question: "Which industries use Batana Oil?",
+    answer: "Batana Oil is used in haircare, skincare, cosmetics and personal care formulations. It is suitable for businesses developing hair oils, conditioners, masks and moisturizing products.",
   },
 ];
