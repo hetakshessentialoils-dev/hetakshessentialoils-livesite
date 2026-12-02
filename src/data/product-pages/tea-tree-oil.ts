@@ -446,7 +446,7 @@ export const htmlPage: ProductPageHtml = {
   <div class="container">
     <div class="section-title ">
       <h2 class="section-title__title">
-        Manufacturers and Bulk Suppliers of TEA TREE OIL
+        Manufacturer and Bulk Supplier of Tea Tree Oil
       </h2>
     </div>
     <div class="row">
