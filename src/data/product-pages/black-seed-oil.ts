@@ -91,7 +91,7 @@ export const landing: ProductLanding = {
     ],
   },
   wholesale: {
-    heading: "Manufacturer of Natural Black Seed Oil",
+    heading: "Manufacturer of 100% Pure & Natural Black Seed Oil",
     bgImage: "/assets/images/products/single-product/black-cumin-seed-oil/Black-seed-oil-manufacturers.webp",
     paragraphs: [
       "Welcome to Hetaksh Essential Oils, India's leading cultivators, manufacturer, producers, suppliers and exporters of Essential Oils, Carrier Oils, Spice Oils, Floral Oils and Hydrosol etc.",
