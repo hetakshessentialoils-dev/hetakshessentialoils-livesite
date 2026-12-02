@@ -41,7 +41,7 @@ export const landing: ProductLanding = {
     },
   ],
   manufacturer: {
-    heading: "Saw Palmetto Oil Bulk Manufacturer in India & Wholesale Supplier in US",
+    heading: "Natural Saw Palmetto Oil & Extract Manufacturer for Bulk Buyers",
     image: "/assets/images/products/single-product/Saw-Palmetto-Oil/Saw-Palmetto-Oil-Wholesale.webp",
     imageAlt: "Saw Palmetto Oil Wholesale",
     paragraphs: [
