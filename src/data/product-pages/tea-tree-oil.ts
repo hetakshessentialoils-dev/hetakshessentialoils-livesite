@@ -2,9 +2,9 @@ import type { FaqItem, ProductPageHtml } from "@/lib/types";
 
 export const htmlPage: ProductPageHtml = {
   slug: "tea-tree-oil",
-  title: "Tea Tree Oil Wholesale Supplier in US | Manufacturer",
-  seoTitle: "Tea Tree Oil Wholesale & Bulk Supplier in US",
-  seoDescription: "Hetaksh Essential Oils offers Tea Tree Oil manufacturing in India and reliable bulk wholesale supply for US buyers.",
+  title: "Tea Tree Oil Manufacturer in India",
+  seoTitle: "Tea Tree Oil Manufacturer in India & Bulk Supplier in USA",
+  seoDescription: "Hetaksh Essential Oils manufactures premium Tea Tree Oil in India and supplies bulk quantities to US businesses, wholesalers and distributors.",
   category: "essential-oils",
   categoryName: "Essential Oils",
   html: `
@@ -16,11 +16,15 @@ export const htmlPage: ProductPageHtml = {
         <div class="col-xl-7 col-lg-7 col-md-6 ">
           <div class="about-one__left wow slideInLeft animated" data-wow-delay=" 100ms">
             <h1 class="section-title__title">
-              Tea Tree Oil Supplier
+              Tea Tree Oil Manufacturer in India & Bulk Supplier in Australia
             </h1>
             <!-- <h4>Active Content (Min 1% Thymoquinone Upto 20% Thymoquinone) </h4> -->
             <p class="about-one__text">
-              Tea Tree Oil, also known as melaleuca oil, is an essential oil that is derived from the leaves of the tea tree plant (Melaleuca alternifolia) and is native to Australia. It is known for its antiseptic and anti-inflammatory properties, and has been used for a variety of medicinal and cosmetic purposes. Traditionally tea tree oil has been used as an antiseptic (germ killer) and an herbal medicine. Steam Distillation is the main process of extraction for this <b>Tea Tree Oil Bulk Supplier</b>. The chemical composition of tea tree oil can vary depending on factors such as the plant species, growing conditions, and extraction methods. Tea Tree Oil is widely used for aromatherapy, skincare, and hair care and for Natural remedies.
+              Tea Tree Oil, also known as Melaleuca Oil, is a natural essential oil obtained from the leaves and terminal branches of the Melaleuca alternifolia plant, which is native to Australia. It is widely used in skincare, haircare, aromatherapy, cosmetics, and personal care formulations due to its distinctive aroma and characteristic chemical composition.
+
+             At Hetaksh Essential Oils, we manufacture and process premium-quality Tea Tree Oil in India and offer bulk supply solutions for businesses across the United States and international markets. Our product is obtained through steam distillation and is available for cosmetic, personal care, and other suitable commercial applications.
+
+             We serve cosmetic manufacturers, pharmaceutical companies, wholesalers, distributors, and personal care brands with bulk packaging options and relevant product quality documentation..
             </p>
             <h4 class="mb-5">
               Available packaging: 25 kg and 180 kg HDPE and GI Drums
