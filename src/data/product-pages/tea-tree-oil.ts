@@ -582,23 +582,23 @@ export const htmlPage: ProductPageHtml = {
 
 export const faqs: FaqItem[] = [
   {
-    question: "Is Tea Tree Oil used in acne care products?",
-    answer: "Yes, Tea Tree Oil is commonly used in face washes, creams, and serums. Many manufacturers use it in acne care products.",
+    question: "Who is a Tea Tree Oil manufacturer in India?",
+    answer: "Hetaksh Essential Oils manufactures and processes Tea Tree Oil in India, offering bulk supply solutions for cosmetic manufacturers, pharmaceutical companies, wholesalers, and international buyers.",
   },
   {
-    question: "What certifications do you offer for Tea Tree Oil?",
-    answer: "We provide COA, MSDS, ISO, GMP, Halal, and Kosher documents. These are available for bulk orders.",
+    question: "Do you supply Tea Tree Oil in bulk to the USA?",
+    answer: "Yes, we provide bulk Tea Tree Oil supply solutions for US-based businesses, including cosmetic manufacturers, distributors, wholesalers, and personal care brands.",
   },
   {
-    question: "Do you offer Tea Tree Oil in bulk quantities?",
-    answer: "Yes, we supply Tea Tree Oil in bulk quantities to businesses worldwide.",
+    question: "What is the extraction method used for Tea Tree Oil?",
+    answer: "Tea Tree Oil is obtained through steam distillation of the leaves and terminal branches of Melaleuca alternifolia.",
   },
   {
-    question: "Do you provide a Non-GMO declaration for Tea Tree Oil?",
-    answer: "Yes, a Non-GMO declaration can be provided upon request. As a trusted supplier, we also provide other required documents.",
+    question: "What are the main chemical constituents of Tea Tree Oil?",
+    answer: "The main constituents include Terpinen-4-ol, Gamma-terpinene, Alpha-terpinene, 1,8-Cineole, Limonene, and Alpha-pinene. Their concentrations can vary by batch.",
   },
   {
-    question: "Which countries do you supply Tea Tree Oil to?",
-    answer: "We supply Tea Tree Oil to customers in more than 40 countries. We work with distributors and businesses globally.",
+    question: "Can you provide COA and MSDS for Tea Tree Oil?",
+    answer: "Yes, relevant product documentation, including COA and MSDS, can be provided to buyers for quality evaluation and commercial requirements.",
   },
 ];
