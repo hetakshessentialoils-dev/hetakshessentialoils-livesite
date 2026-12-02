@@ -3,7 +3,7 @@ import type { FaqItem, ProductPageHtml } from "@/lib/types";
 export const htmlPage: ProductPageHtml = {
   slug: "peppermint-oil",
   title: "Bulk Peppermint Oil Manufacturer in India",
-  seoTitle: "Bulk Peppermint Oil Manufacturer & Supplier in India",
+  seoTitle: "Peppermint Oil Manufacturer in India & Bulk Supplier in US",
   seoDescription: "Hetaksh Essential Oils is a Peppermint Oil Manufacturer in India, offering premium-quality oil and reliable bulk wholesale supply for US buyers.",
   category: "essential-oils",
   categoryName: "Essential Oils",
@@ -16,7 +16,7 @@ export const htmlPage: ProductPageHtml = {
         <div class="col-xl-7 col-lg-7 col-md-6 ">
           <div class="about-one__left wow slideInLeft animated" data-wow-delay=" 100ms">
             <h1 class="section-title__title">
-              Bulk Peppermint Oil Manufacturer in India
+              Bulk Peppermint Oil Manufacturer in India & Bulk Supplier in US
             </h1>
             <p class="about-one__text">
               Our commitment to providing undiluted Peppermint oil and maintaining the highest levels of extraction purity has positioned us as a leading <b>bulk supplier of peppermint oil</b> in the industry. We take great pride in sourcing only the finest peppermint plants to ensure that our oil retains its natural, powerful properties. By focusing on purity and effectiveness, we are able to deliver a product that fulfils the high standards expected by our customers.
@@ -25,7 +25,7 @@ export const htmlPage: ProductPageHtml = {
               As a trusted bulk manufacturer of peppermint oil, we adapt advanced extraction techniques to preserve the therapeutic benefits of the oil. This ensures that the end product is rich in menthol and other major compounds that provide the refreshing, cooling sensation peppermint oil is known for. Our oil is widely used in various industries, including aromatherapy, skin and hair care, cosmetics, and pharmaceuticals.
             </p>
             <p class="about-one__text">
-              For those requiring larger quantities, we also serve as a reliable <b>wholesale supplier of peppermint oil</b>, offering cost-effective solutions for bulk orders. Our bulk peppermint oil is perfect for businesses looking to maintain a consistent supply of high-quality oil for use in their products. Whether you need peppermint oil for health, beauty, or wellness purposes, we ensure a steady and reliable supply, making us the go-to source for bulk peppermint oil.
+              For those requiring larger quantities, we also serve as a reliable <b>wholesale supplier of peppermint oil</b>, offering cost-effective solutions for bulk orders in United States. Our bulk peppermint oil is perfect for businesses looking to maintain a consistent supply of high-quality oil for use in their products. Whether you need peppermint oil for health, beauty, or wellness purposes, we ensure a steady and reliable supply, making us the go-to source for bulk peppermint oil.
             </p>
             <h4 class="mb-4">
               Available packaging: 25 kg and 180 kg HDPE and GI Drums
