@@ -48,7 +48,7 @@ export const landing: ProductLanding = {
     },
   ],
   manufacturer: {
-    heading: "Black Seed Oil Manufacturer in India & Bulk Exporter to USA & Global Markets",
+    heading: "Natural Black Seed Oil Manufacturer in India & Bulk Exporter to USA & Global Markets",
     image: "/assets/images/products/single-product/black-cumin-seed-oil/Black-seed-oil-bulk.webp",
     imageAlt: "Black Seed Oil Bulk",
     paragraphs: [
