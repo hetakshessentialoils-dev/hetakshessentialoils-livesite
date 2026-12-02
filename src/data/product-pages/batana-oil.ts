@@ -149,7 +149,7 @@ export const htmlPage: ProductPageHtml = {
                 Premium Quality Batana Oil & Batana Butter for Bulk Buyers
               </h2>
               <p class="mb-3">
-                Originated in South America & United States, Batana Oil & Butter is a high-quality product, carefully sourced and produced through cold pressing and CO2 supercritical extraction methods. The oil ranges in hue from yellow to reddish brown, ensuring that it retains its potent active content, which includes a minimum of 1% oleic acid. If prepared at a temperature of approximately 60-80°C, this oil maintains its rich composition, which is essential for hair and skin restoration.
+                Batana Oil & Butter is a high-quality product, carefully sourced and produced through cold pressing and CO2 supercritical extraction methods. The oil ranges in hue from yellow to reddish brown, ensuring that it retains its potent active content, which includes a minimum of 1% oleic acid. If prepared at a temperature of approximately 60-80°C, this oil maintains its rich composition, which is essential for hair and skin restoration.
               </p>
               <p class="mb-3">
                 Our manufacturing process is meticulously controlled to ensure the highest quality, and we take pride in being a trusted <b>Batana Oil manufacturer in India</b>. Our product is prepared with the goal of retaining its authentic properties. Fluid in appearance and golden in color, our Wholesale Batana Oil has a characteristic nutty taste and aroma. It is insoluble in alcohol and water, with moisture content kept below 1%. To ensure its longevity, our product is best used when stored in a well-fitted container in a cool, dark place.
@@ -473,7 +473,7 @@ export const htmlPage: ProductPageHtml = {
     <div class="row">
       <div class="col-md-12">
         <p>
-          We are Bulk suppliers & wholesale manufacturer of premium quality “Batana Oil & Butter Bulk Suppliers” and a supplier and exporter, manufacturers, producers, suppliers and exporters of Essential Oils, Carrier Oils, Spice Oils, Floral Oils and Hydrosol etc.
+          We are a manufacturer and bulk supplier of premium-quality Batana Oil and Batana Butter, serving cosmetic manufacturers, wholesalers, distributors, and businesses across the United States and international markets. In addition to our Batana Oil range, we offer a wide selection of essential oils, carrier oils, spice oils, floral oils, and hydrosols. With manufacturing and processing operations in India, we focus on product quality, consistent supply, and reliable business partnerships to meet the diverse requirements of the global beauty, wellness, and personal care industries.
         </p>
         <p>
           Our product list includes more than 200+ products, which we export to more than 40+ countries worldwide. As one of the recognized exporters with ISO 9001:2015 & GMP accreditation we are pleased to introduce Hetaksh Essential Oils as a company that offers 100% pure and natural products.
