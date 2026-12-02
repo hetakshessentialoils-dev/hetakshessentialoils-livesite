@@ -134,7 +134,7 @@ export const htmlPage: ProductPageHtml = {
                 Peppermint Oil Manufacturer & Global Bulk Supply
               </h2>
               <p class="mb-3">
-                We manufacture and process premium-quality Peppermint Oil in India and provide bulk supply solutions to businesses across the United States and international markets. Our focus is on maintaining product consistency, meeting applicable quality specifications, and supporting the commercial requirements of different industries.
+                We manufacturer and process premium-quality Peppermint Oil in India and provide bulk supply solutions to businesses across the United States and international markets. Our focus is on maintaining product consistency, meeting applicable quality specifications, and supporting the commercial requirements of different industries.
               </p>
               <p class="mb-3">
                 Our product range serves pharmaceutical companies, cosmetic manufacturers, oral care brands, flavour and fragrance houses, personal care businesses, wholesalers, and distributors.
