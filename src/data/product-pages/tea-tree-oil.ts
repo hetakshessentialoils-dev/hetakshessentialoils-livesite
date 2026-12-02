@@ -111,30 +111,30 @@ export const htmlPage: ProductPageHtml = {
           <div class="product-content-right">
             <div class=" wow slideInRight animated" data-wow-delay="100ms">
               <h2 class="section-title__title">
-                BULK Manufacturer of TEA TREE OIL From USA
+                Premium Quality Tea Tree Oil for Bulk Supplier
               </h2>
               <p class="mb-3">
-                At Hetaksh, we are offering Pharmaceutical grade Tea Tree Oil which is available in a grade complying with the applicable BP/Ph. Eur. monograph.
+                Tea Tree Oil contains several naturally occurring chemical constituents that contribute to its characteristic aroma and properties. Its composition may vary depending on the botanical source, growing conditions, raw material quality, and distillation process.
               </p>
               <h5>
                 <p class="mb-3">
-                  The major components of Hetaksh Tea Tree Oil typically include:
+                  Some of the major constituents commonly found in Tea Tree Oil include:
                 </p>
               </h5>
               <p class="mb-3">
-                1. Terpinen-4-ol, Alpha Pinene, Sabinene Alpha Terpinene, Limonene, Cineol ,Gamma Terpinene, Para Cymene , Terpinolene, Terpinen-4-ol, Aromadendrene & Alpha Terpineol.
+                1. Terpinen-4-ol: One of the major constituents of Tea Tree Oil, known for its characteristic antimicrobial properties and important role in the oil's quality profile.
               </p>
               <p class="mb-3">
-                2. Terpinen-4-ol: This is the most abundant and well-studied component of tea tree oil bulk manufacturer, and is responsible for many of its antimicrobial and anti-inflammatory properties.
+                2. Gamma-terpinene: A naturally occurring terpene that contributes to the oil's fresh, herbal aroma and antioxidant activity.
               </p>
               <p class="mb-3">
-                3. Gamma-terpinene: This is another important component of tea tree oil that has been shown to have antimicrobial activity.
+                3. Alpha-pinene: A naturally occurring compound with a fresh, pine-like aroma that contributes to the oil's overall fragrance profile.
               </p>
               <p class="mb-3">
-                4. Alpha-terpinene: This compound is also found in tea tree oil and has been shown to have antioxidant and anti-inflammatory properties.
+                4. 1,8-Cineole: Also known as Eucalyptol, this compound has a fresh, camphor-like aroma and contributes to the oil's aromatic characteristics.
               </p>
               <p class="mb-3">
-                5. 1,8-cineole (eucalyptol): This compound is found in small amounts in <b>Tea tree oil wholesale suppliers</b>, and has been shown to have anti-inflammatory and analgesic properties.
+                5. Alpha-terpineol: An oxygenated terpene with a mild, floral aroma that contributes to the fragrance characteristics of Tea Tree Oil.
               </p>
               <p>
                 Other minor components of Tea Tree Oil include Alpha-pinene, Limonene, Terpinolene, and Sabinene.
