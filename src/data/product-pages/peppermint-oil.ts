@@ -131,31 +131,31 @@ export const htmlPage: ProductPageHtml = {
           <div class="product-content-right">
             <div class=" wow slideInRight animated" data-wow-delay="100ms">
               <h2 class="section-title__title">
-                Peppermint Oil Manufacturer
+                Peppermint Oil Manufacturing & Global Bulk Supply
               </h2>
               <p class="mb-3">
-                Peppermint Oil is extracted from the leaves of the Peppermint plant (Mentha Piperita) through Steam Distillation and is known for its many health benefits.
+                We manufacture and process premium-quality Peppermint Oil in India and provide bulk supply solutions to businesses across the United States and international markets. Our focus is on maintaining product consistency, meeting applicable quality specifications, and supporting the commercial requirements of different industries.
               </p>
               <p class="mb-3">
-                The Hetaksh Peppermint Oil is a yellow or pale greenish-yellow liquid, with a characteristic odor and a slight sensation of cold.
+                Our product range serves pharmaceutical companies, cosmetic manufacturers, oral care brands, flavour and fragrance houses, personal care businesses, wholesalers, and distributors.
               </p>
               <h5 class="mb-2">
-                The chemical composition includes
+                Our Supply Capabilities Include:
               </h5>
               <p>
-                <strong class="cyb">Menthone:-</strong> A refreshing essential oil with a minty aroma.
+                <strong class="cyb">Manufacturing & Processing:-</strong> Peppermint Oil manufacturing and processing in India.
               </p>
               <p>
-                <strong class="cyb">Menthofuran:-</strong> An organic compound found in various plants, including peppermint and eucalyptus.
+                <strong class="cyb">Available Grades:-</strong> IP, BP/Ph. Eur., USP/NF and other available product specifications.
               </p>
               <p>
-                <strong class="cyb">Menthyl Acetate:-</strong> A naturally occurring ester with a minty scent commonly used in perfumes and flavorings.
+                <strong class="cyb">Quality Documentation:-</strong> Batch-specific COA, MSDS, TDS and relevant analytical reports.
               </p>
               <p>
-                <strong class="cyb">Menthol:-</strong> A cooling compound found in mint plants and used in various products, from toothpaste to cough drops.
+                <strong class="cyb">International Supply:-</strong> Bulk supply coordination for US-based buyers and international customers.
               </p>
               <p>
-                Our motivation to distribute undiluted Peppermint oil and maintain extraction purity has made us the leading bulk Mint Oil Supplier in the industry. We deal in Peppermint Oil Bulk.
+                We aim to build long-term business relationships by offering quality-focused products, relevant technical documentation, and dependable bulk supply support for the global essential oils industry.
               </div>
             </div>
           </div>
