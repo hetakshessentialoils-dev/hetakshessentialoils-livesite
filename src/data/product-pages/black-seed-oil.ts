@@ -5,7 +5,7 @@ export const landing: ProductLanding = {
   category: "essential-oils",
   categoryName: "Essential Oils",
   headerBgId: "sing-bg-img-2",
-  title: "Black Seed Oil Manufacturer & Supplier in India",
+  title: "Black Seed Oil Manufacturer in India & Bulk Supplier in US",
   subtitle: "Active Content (Min 1% to 20% Thymoquinone)",
   intro: [
     "Our Black Seed Oil, also known as Kalonji Oil or Nigella sativa Oil, is manufactured in India for wholesale export to the USA and global markets. The oil ranges from brownish-yellow to deep brown and is extracted through cold pressing and CO₂ supercritical methods. Black Seed Extract is also available as a powder with documented thymoquinone concentrations.",
@@ -117,8 +117,8 @@ export const landing: ProductLanding = {
     aim: "While standing high in the market of oils, Hetaksh a well-reputed brand is visionary in providing turnkey needs of high-end projects in a short time. Our core aim is to become a well-reputed brand with the ability to take on and fulfill end-to-end projects for major pharmaceutical companies. With our services, we want to serve the market effectively.",
     customers: "We aim to supply our product in bulk and with this in mind, we strive to connect with the major players in the pharmaceutical industry. To us, our customers are the managers and the evangelist of our services and we will ensure the high-end services to them in one go. We will make sure to provide quality products to our services. At last, happy customers means happy Hetaksh!",
   },
-  seoTitle: "Black Seed Oil Manufacturer & Supplier from India",
-  seoDescription: "Hetaksh Essential Oils is a leading Black Seed Oil Manufacturer & Bulk Supplier in India, offering black seed oil with up to 20% Thymoquinone to US buyers.",
+  seoTitle: "Black Seed Oil Manufacturer In India & Bulk Supplier in US",
+  seoDescription: "Hetaksh Essential Oils is a leading Black Seed Oil Manufacturer in India, offering up to 20% Thymoquinone with reliable bulk supply to US buyers.",
 };
 
 export const faqs: FaqItem[] = [
