@@ -131,7 +131,7 @@ export const htmlPage: ProductPageHtml = {
           <div class="product-content-right">
             <div class=" wow slideInRight animated" data-wow-delay="100ms">
               <h2 class="section-title__title">
-                Peppermint Oil Manufacturing & Global Bulk Supply
+                Peppermint Oil Manufacturer & Global Bulk Supply
               </h2>
               <p class="mb-3">
                 We manufacture and process premium-quality Peppermint Oil in India and provide bulk supply solutions to businesses across the United States and international markets. Our focus is on maintaining product consistency, meeting applicable quality specifications, and supporting the commercial requirements of different industries.
@@ -355,7 +355,7 @@ export const htmlPage: ProductPageHtml = {
             <div class="product-content-right">
               <div class=" wow slideInleft animated" data-wow-delay="100ms">
                 <h2 class="section-title__title">
-                  Peppermint Oil Supplier & Bulk Exporter
+                  Peppermint Oil Supplier & Bulk Export in US 
                 </h2>
                 <p class="mb-3">
                   Hetaksh Essential Oils is a direct <b>Peppermint Oil manufacturer in India</b> and global bulk supplier of pure Mentha piperita oil to the USA, Europe, Asia, and 40+ international markets. Extracted from fresh peppermint leaves via steam distillation, our oil delivers a crisp, cooling aroma and high therapeutic potency. It is widely trusted by pharmaceutical, oral care, cosmetic, nutraceutical, and food & flavoring manufacturers for its consistent purity and compliance with global pharmacopoeia standards.
@@ -428,7 +428,7 @@ export const htmlPage: ProductPageHtml = {
           <div class="col-xl-12 col-lg-12 col-md-12">
             <div class="product-content-right">
               <h2 class="section-title__title">
-                Bulk Peppermint Oil Manufacturer & Supplier
+                Peppermint Oil Manufacturer in India
               </h2>
               <p class="mb-3">
                 Peppermint oil is a genus of plants of the Lamiaceae family, also known as Mint. There are thought to be 13 to 24 distinct species. Where some species’ ranges intersect, hybridization happens naturally. There are numerous varieties and hybrids, which include Peppermint, Wild Mint Oil.
