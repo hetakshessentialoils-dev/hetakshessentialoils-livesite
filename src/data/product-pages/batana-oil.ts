@@ -16,7 +16,7 @@ export const htmlPage: ProductPageHtml = {
         <div class="col-xl-7 col-lg-7 col-md-6 ">
           <div class="about-one__left wow slideInLeft animated" data-wow-delay=" 100ms">
             <h1 class="section-title__title" style="color:white">
-              Natural Batana Oil & Butter Manufacturer in India
+              Batana Oil & Butter Manufacturer in India
             </h1>
             <!-- <h4>Active Content (Min 1% Thymoquinone Upto 20% Thymoquinone) </h4> -->
             <p class="about-one__text" style="color:white">
@@ -146,13 +146,13 @@ export const htmlPage: ProductPageHtml = {
           <div class="product-content-right">
             <div class=" wow slideInRight animated" data-wow-delay="100ms">
               <h2 class="section-title__title">
-                Bulk Manufacturer of Batana Oil & Butter In India | Wholesale Supplier in United States
+                Natural Batana Oil Manufacturer in India & Bulk Supplier in United States
               </h2>
               <p class="mb-3">
                 Originated in South America & United States, Batana Oil & Butter is a high-quality product, carefully sourced and produced through cold pressing and CO2 supercritical extraction methods. The oil ranges in hue from yellow to reddish brown, ensuring that it retains its potent active content, which includes a minimum of 1% oleic acid. If prepared at a temperature of approximately 60-80°C, this oil maintains its rich composition, which is essential for hair and skin restoration.
               </p>
               <p class="mb-3">
-                Our manufacturing process is meticulously controlled to ensure the highest quality, and we take pride in being a trusted <b>Batana Oil wholesale supplier in United States</b>. Our product is prepared with the goal of retaining its authentic properties. Fluid in appearance and golden in color, our Wholesale Batana Oil has a characteristic nutty taste and aroma. It is insoluble in alcohol and water, with moisture content kept below 1%. To ensure its longevity, our product is best used when stored in a well-fitted container in a cool, dark place.
+                Our manufacturing process is meticulously controlled to ensure the highest quality, and we take pride in being a trusted <b>Batana Oil manufacturer in India</b>. Our product is prepared with the goal of retaining its authentic properties. Fluid in appearance and golden in color, our Wholesale Batana Oil has a characteristic nutty taste and aroma. It is insoluble in alcohol and water, with moisture content kept below 1%. To ensure its longevity, our product is best used when stored in a well-fitted container in a cool, dark place.
               </p>
               <p>
                 Additionally, we focus on maintaining transparency in our product by minimizing the inclusion of heavy metals such as lead, mercury, arsenic, and cadmium, which are kept at levels below 1 ppm (approximately 10 ppm in total). The inclusion of microbiological impurities, such as yeasts and molds, is limited to less than 10 cfu/g, with Salmonella, E. coli, and Pseudomonas aeruginosa being completely absent.
@@ -467,13 +467,13 @@ export const htmlPage: ProductPageHtml = {
   <div class="container">
     <div class="section-title ">
       <h2 class="section-title__title">
-        Manufacturers and Bulk Suppliers of Batana Oil & Butter
+        Manufacturer and Bulk Suppliers of Batana Oil & Butter
       </h2>
     </div>
     <div class="row">
       <div class="col-md-12">
         <p>
-          We are Bulk suppliers & wholesale manufacturers of premium quality “Batana Oil & Butter Bulk Suppliers” and a supplier and exporter, manufacturers, producers, suppliers and exporters of Essential Oils, Carrier Oils, Spice Oils, Floral Oils and Hydrosol etc.
+          We are Bulk suppliers & wholesale manufacturer of premium quality “Batana Oil & Butter Bulk Suppliers” and a supplier and exporter, manufacturers, producers, suppliers and exporters of Essential Oils, Carrier Oils, Spice Oils, Floral Oils and Hydrosol etc.
         </p>
         <p>
           Our product list includes more than 200+ products, which we export to more than 40+ countries worldwide. As one of the recognized exporters with ISO 9001:2015 & GMP accreditation we are pleased to introduce Hetaksh Essential Oils as a company that offers 100% pure and natural products.
