@@ -16,7 +16,7 @@ export const htmlPage: ProductPageHtml = {
         <div class="col-xl-7 col-lg-7 col-md-6 ">
           <div class="about-one__left wow slideInLeft animated" data-wow-delay=" 100ms">
             <h1 class="section-title__title" style="color:white">
-              Batana Oil & Butter Manufacturer in India
+              Batana Oil Manufacturer in India & Bulk Supplier in US
             </h1>
             <!-- <h4>Active Content (Min 1% Thymoquinone Upto 20% Thymoquinone) </h4> -->
             <p class="about-one__text" style="color:white">
