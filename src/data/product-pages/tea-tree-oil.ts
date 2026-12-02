@@ -452,7 +452,7 @@ export const htmlPage: ProductPageHtml = {
     <div class="row">
       <div class="col-md-12">
         <p>
-          We proudly introduce ourselves "Tea Tree Oil Suppliers" as leading manufacturers, suppliers of Essential Oils, Carrier Oils, Hydrosols, Floral Oils etc.
+          We manufacture and process premium-quality Tea Tree Oil in India and provide bulk supply solutions to businesses across the United States and international markets. Our focus is on product consistency, quality documentation, and dependable supply support for commercial buyers.
         </p>
         <p>
           We are Wholesale & Bulk suppliers of "Tea Tree Oil" throughout Pharmaceutical Companies, Cosmetic companies etc. Currently we are exporting to more than 40 countries worldwide. We are one of the largest cultivators and exporters with ISO 9001:2015 & GMP accreditation.
