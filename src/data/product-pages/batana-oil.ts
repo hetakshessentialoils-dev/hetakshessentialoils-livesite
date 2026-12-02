@@ -580,13 +580,13 @@ export const htmlPage: ProductPageHtml = {
                 Our Aim
               </h2>
               <p class="mb-3">
-                While standing high in the market of oils, Hetaksh a well-reputed brand is visionary in providing turnkey needs of high-end projects in a short time. Our core aim is to become a well-reputed brand with the ability to take on and fulfill end-to-end projects for major pharmaceutical companies. With our services, we want to serve the market effectively.
+                Our aim is to provide premium-quality Batana Oil solutions to businesses seeking a dependable bulk supply partner. We focus on maintaining consistent product quality, offering suitable product grades, and meeting the requirements of cosmetic manufacturers, haircare brands, wholesalers, and distributors. With manufacturing and processing operations in India and bulk supply services for the US market, we strive to support our customers with reliable sourcing, quality documentation, and flexible business solutions.
               </p>
               <h2 class="section-title__title">
                 Our Customers
               </h2>
               <p>
-                We aim to supply our product in bulk and with this in mind, we strive to connect with the major players in the pharmaceutical industry. To us, our customers are the managers and the evangelist of our services and we will ensure the high-end services to them in one go. We will make sure to provide quality products to our services. At last, happy customers means happy Hetaksh!
+                We serve a wide range of B2B customers looking for premium-quality Batana Oil for commercial and industrial applications. Our customers include cosmetic manufacturers, haircare and skincare brands, personal care product developers, wholesalers, distributors, and importers. Whether businesses require Batana Oil for hair oils, conditioners, hair masks, moisturizing products, or other cosmetic formulations, we aim to provide suitable bulk supply solutions according to their requirements.
               </p>
             </div>
           </div>
