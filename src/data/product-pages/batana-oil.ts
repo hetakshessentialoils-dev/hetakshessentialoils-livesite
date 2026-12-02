@@ -2,9 +2,9 @@ import type { FaqItem, ProductPageHtml } from "@/lib/types";
 
 export const htmlPage: ProductPageHtml = {
   slug: "batana-oil",
-  title: "Pure Batana Oil Wholesale & Bulk Supplier in US",
-  seoTitle: "Pure Batana Oil Wholesale & Bulk Supplier in US",
-  seoDescription: "Looking for Batana Oil Wholesale? Hetaksh Essential Oils offers 100% pure, natural oil in bulk with competitive pricing for US B2B buyers.",
+  title: "Natural Batana Oil Manufacturer in India",
+  seoTitle: "Batana Oil Manufacturer In India & Bulk Supplier in US",
+  seoDescription: "Hetaksh Essential Oils is a Batana Oil Manufacturer in India, providing premium-quality Batana Oil with reliable bulk supply across the US.",
   category: "carrier-oils",
   categoryName: "Carrier Oils",
   html: `
@@ -16,7 +16,7 @@ export const htmlPage: ProductPageHtml = {
         <div class="col-xl-7 col-lg-7 col-md-6 ">
           <div class="about-one__left wow slideInLeft animated" data-wow-delay=" 100ms">
             <h1 class="section-title__title" style="color:white">
-              BATANA OIL & BUTTER BULK SUPPLIER IN US
+              Natural Batana Oil & Butter Manufacturer in India
             </h1>
             <!-- <h4>Active Content (Min 1% Thymoquinone Upto 20% Thymoquinone) </h4> -->
             <p class="about-one__text" style="color:white">
