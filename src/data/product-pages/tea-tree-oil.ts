@@ -562,13 +562,13 @@ export const htmlPage: ProductPageHtml = {
                 Our Aim
               </h2>
               <p class="mb-3">
-                While standing high in the market of oils, Hetaksh a well-reputed brand is visionary in providing turnkey needs of high-end projects in a short time. Our core aim is to become a well-reputed brand with the ability to take on and fulfill end-to-end projects for major pharmaceutical companies. We aim to serve commercial buyers effectively.
+                Our aim is to provide quality-focused Tea Tree Oil manufacturing and bulk supply solutions for businesses in the global cosmetics, pharmaceutical, and personal care industries. We focus on product consistency, transparent documentation, and dependable customer support to meet the commercial requirements of our customers.
               </p>
               <h2 class="section-title__title">
                 Our Customers
               </h2>
               <p>
-                We aim to supply our product in bulk and with this in mind, we strive to connect with the major players in the pharmaceutical industry. To us, our customers are the managers and the evangelist of our services and we will ensure the high-end services to them in one go. We will make sure to provide quality products to our services. At last, happy customers means happy Hetaksh!
+                We serve cosmetic manufacturers, pharmaceutical companies, skincare and haircare brands, wholesalers, distributors, importers, and personal care product developers. Our bulk supply solutions are designed to support businesses that use Tea Tree Oil in commercial formulations and product development.
               </p>
             </div>
           </div>
