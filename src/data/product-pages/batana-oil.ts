@@ -146,7 +146,7 @@ export const htmlPage: ProductPageHtml = {
           <div class="product-content-right">
             <div class=" wow slideInRight animated" data-wow-delay="100ms">
               <h2 class="section-title__title">
-                Natural Batana Oil Manufacturer in India & Bulk Supplier in United States
+                Premium Quality Batana Oil & Batana Butter for Bulk Buyers
               </h2>
               <p class="mb-3">
                 Originated in South America & United States, Batana Oil & Butter is a high-quality product, carefully sourced and produced through cold pressing and CO2 supercritical extraction methods. The oil ranges in hue from yellow to reddish brown, ensuring that it retains its potent active content, which includes a minimum of 1% oleic acid. If prepared at a temperature of approximately 60-80°C, this oil maintains its rich composition, which is essential for hair and skin restoration.
