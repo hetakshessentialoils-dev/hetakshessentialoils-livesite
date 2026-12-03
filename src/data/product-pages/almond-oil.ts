@@ -548,13 +548,13 @@ export const htmlPage: ProductPageHtml = {
                                       Our Aim
                                     </h2>
                                     <p class="mb-3">
-                                      While standing high in the market of oils, Hetaksh a well-reputed brand is visionary in providing turnkey needs of high-end projects in a short time. Our core aim is to become a well-reputed brand with the ability to take on and fulfill end-to-end projects for major pharmaceutical companies. With our services, we want to serve the market effectively.
+                                      Our aim is to provide quality Almond Oil that meets the sourcing and formulation requirements of businesses across different industries. As a manufacturer in India and bulk supplier in the US, we focus on product quality, consistent supply and reliable business relationships. We strive to support cosmetic, skincare and personal care manufacturers with suitable product specifications, quality documentation and bulk packaging solutions. Our goal is to make bulk Almond Oil sourcing straightforward and dependable for our customers.
                                     </p>
                                     <h2 class="section-title__title">
                                       Our Customers
                                     </h2>
                                     <p>
-                                      We aim to supply our product in bulk and with this in mind, we strive to connect with the major players in the pharmaceutical industry. To us, our customers are the managers and the evangelist of our services and we will ensure the high-end services to them in one go. We will make sure to provide quality products to our services. At last, happy customers means happy Hetaksh!
+                                      We work with businesses that require quality Almond Oil for commercial manufacturing and product development. Our customers include cosmetic manufacturers, skincare brands, personal care companies, haircare product manufacturers and wholesale distributors. We understand the importance of consistent quality, timely supply and proper product documentation in bulk procurement. Whether businesses need Almond Oil for existing formulations or new product development, we aim to support their requirements with suitable bulk supply solutions.
                                     </p>
                                   </div>
                                 </div>
