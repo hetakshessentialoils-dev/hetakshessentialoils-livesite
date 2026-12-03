@@ -389,7 +389,7 @@ export const htmlPage: ProductPageHtml = {
                         <div class="container">
                           <div class="section-title ">
                             <h2 class="section-title__title">
-                              Manufacturer of Almond Oil Bulk Supplier
+                              Natural Almond Oil Manufacturer in India | US Bulk Supplier
                               </h2>
                           </div>
                           <div class="row">
@@ -398,7 +398,7 @@ export const htmlPage: ProductPageHtml = {
                                 We are pleased to introduce Hetaksh Essential Oils as “Almond Oil bulk supplier“, Indian leading cultivators, manufacturers, producers, suppliers and exporters of Essential Oils, Carrier Oils, Spice Oils, Floral Oils and Hydrosol etc.
                               </p>
                               <p>
-                                We are Almond Oil bulk suppliers in United States/India, we provide Almond Oil in documented product grades. We are a leading Almond Oil supplier and we also supply more than 200 products. Currently we are exporting to 40+ countries with more than 500 clients worldwide. We are one of the largest cultivators and exporters with ISO 9001:2015 & GMP accreditation. We are a government-recognized Export House and exporting our Products to more than 40 countries worldwide.
+                                We are Almond Oil manufacturer in India, we provide Almond Oil in documented product grades. We are a leading Almond Oil supplier and we also supply more than 200 products. Currently we are exporting to 40+ countries with more than 500 clients worldwide. We are one of the largest cultivators and exporters with ISO 9001:2015 & GMP accreditation. We are a government-recognized Export House and exporting our Products to more than 40 countries worldwide.
                               </p>
                               <p>
                                 We are supplying our Products to top ranked Nutraceutical Companies, Pharmaceuticals Companies, Flavor & Fragrance houses, Oral & Personal Care Companies, Tobacco Manufacturers, Ayurvedic Companies and FMCG manufacturers in India and round the Globe.
@@ -407,7 +407,7 @@ export const htmlPage: ProductPageHtml = {
                                 With strict procurement of 100% Natural and Genuine raw material directly from the farmers and stringent manufacturing & quality control methods, we can supply products in grades complying with applicable IP, BP, EP, USP, and JP specifications. We can also customize our Products as per quality requirements and specifications of the customers.
                               </p>
                               <p>
-                                You may visit our website Hetaksh Essential Oils for our Company’s Profile and Product details.
+                                You may visit our website <a href="/">Hetaksh Essential Oils</a> for our Company’s Profile and Product details.
                               </p>
                             </div>
                           </div>
