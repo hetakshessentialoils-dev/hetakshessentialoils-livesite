@@ -2,9 +2,9 @@ import type { FaqItem, ProductPageHtml } from "@/lib/types";
 
 export const htmlPage: ProductPageHtml = {
   slug: "sesame-oil",
-  title: "Sesame Oil Wholesale & Bulk Supplier in US",
-  seoTitle: "Sesame Oil Wholesale & Bulk Supplier in US",
-  seoDescription: "Looking for Sesame Oil in bulk? Hetaksh Essential Oils offers wholesale supplier in the USA at competitive prices for commercial buyers.",
+  title: "Sesame Oil Manufacturer in India & US Bulk Supplier",
+  seoTitle: "Sesame Oil Manufacturer in India & US Bulk Supplier",
+  seoDescription: "Hetaksh Essential Oils is a Sesame Oil Manufacturer in India and Bulk Supplier in the US, offering premium-quality sesame oil for global businesses.",
   category: "carrier-oils",
   categoryName: "Carrier Oils",
   html: `
