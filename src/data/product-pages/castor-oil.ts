@@ -26,7 +26,7 @@ export const htmlPage: ProductPageHtml = {
         <div class="col-xl-7 col-lg-7 col-md-6 ">
           <div class="about-one__left wow slideInLeft animated" data-wow-delay=" 100ms">
             <h1 class="section-title__title">
-              Trusted wholesale manufacturer Castor Oil
+              Castor Oil Manufacturer in India and Bulk Supplier in US
             </h1>
             <p class="about-one__text">
               As a Castor Oil manufacturer in India and bulk supplier in US, we offer the most premium quality Castor Oil cold pressed and injectable carrier Oil. Our Castor oil is extracted from castor seeds by cold pressed method and is used as a laxative, lubricant, and in various industrial applications. Our Castor Oil is available in food, pharmaceutical, and cosmetic grades in India and exported in bulk orders globally. Castor primarily grows in the Mediterranean basin, Eastern Africa, and parts of United States.
