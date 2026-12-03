@@ -629,13 +629,13 @@ export const htmlPage: ProductPageHtml = {
                 Our Aim
               </h2>
               <p class="mb-3">
-                While standing high in the market of oils, Hetaksh a well-reputed brand is visionary in providing turnkey needs of high-end projects in a short time. Our core aim is to become a well-reputed brand with the ability to take on and fulfill end-to-end projects for major pharmaceutical companies. With our services, we want to serve the market effectively.
+                Our aim is to manufacturer quality Sesame Oil in India and supply it in bulk to businesses across the United States and international markets. We focus on meeting the sourcing requirements of pharmaceutical, cosmetic, personal care and industrial manufacturers by offering suitable product grades, reliable specifications and consistent supply support.
               </p>
               <h2 class="section-title__title">
                 Our Customers
               </h2>
               <p>
-                We aim to supply our product in bulk and with this in mind, we strive to connect with the major players in the pharmaceutical industry. To us, our customers are the managers and the evangelist of our services and we will ensure the high-end services to them in one go. We will make sure to provide quality products to our services. At last, happy customers means happy Hetaksh!
+                We work with businesses that require Sesame Oil for their manufacturing and product formulation needs. Our customers include pharmaceutical companies, cosmetic manufacturers, personal care brands, wholesalers and ingredient distributors. We understand the importance of product specifications, quality documentation and dependable bulk packaging in B2B sourcing. Our focus is to build long-term business relationships by supporting our customers with suitable products and reliable supply services.
               </p>
             </div>
           </div>
