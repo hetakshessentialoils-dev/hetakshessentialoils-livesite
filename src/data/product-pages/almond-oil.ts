@@ -568,23 +568,23 @@ export const htmlPage: ProductPageHtml = {
 
 export const faqs: FaqItem[] = [
   {
-    question: "What is the shelf life of Almond Oil for bulk quantity orders?",
-    answer: "When stored in a cool and dry place, our Almond Oil has a shelf life of up to 2 years. Proper storage helps maintain the quality of Almond Oil during its shelf life.",
+    question: "Who is an Almond Oil Manufacturer in India?",
+    answer: "Hetaksh Essential Oils manufactures Almond Oil in India, focusing on product quality and bulk supply requirements for cosmetic, skincare and personal care businesses.",
   },
   {
-    question: "How can I place a bulk order for Almond Oil?",
-    answer: "You can place a bulk Almond Oil order by contacting us via mail, WhatsApp, or call with your required quantity and specifications.",
+    question: "Do you supply Almond Oil in bulk to the US?",
+    answer: "Yes, we supply Almond Oil in bulk quantities to US businesses, including cosmetic manufacturers, skincare brands and wholesale distributors.",
   },
   {
-    question: "Do you export Almond Oil in bulk internationally?",
-    answer: "Yes, we export bulk quantities of Almond Oil worldwide.",
+    question: "What is the difference between Sweet Almond Oil and Bitter Almond Oil?",
+    answer: "Sweet Almond Oil is commonly used in skincare, haircare and cosmetic formulations. Bitter Almond Oil has a different chemical composition and requires specific processing and safety considerations.",
   },
   {
-    question: "Can you provide a sample before placing a bulk commercial order?",
-    answer: "Yes, samples can be provided for testing and evaluation.",
+    question: "What are the common uses of Sweet Almond Oil?",
+    answer: "Sweet Almond Oil is commonly used in moisturizers, body lotions, massage oils, hair conditioners, skincare products and other personal care formulations.",
   },
   {
-    question: "Do you provide quality documents with Almond Oil?",
-    answer: "Yes, COA and related documents are available upon request.",
+    question: "Can you provide quality documents for Almond Oil?",
+    answer: "Yes, relevant product documentation such as Certificate of Analysis (COA), Material Safety Data Sheet (MSDS) and Technical Data Sheet (TDS) can be requested, subject to product grade and availability.",
   },
 ];
