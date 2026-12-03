@@ -29,7 +29,7 @@ export const htmlPage: ProductPageHtml = {
               Sesame Oil Manufacturer in India & US Bulk Supplier
             </h1>
             <p class="about-one__text">
-              Sesame oil, also known as sesame seed oil, is extracted from the seeds of the sesame plant (Sesamum indicum) through cold pressed method and Solvent extraction. Our Sesame Oil wholesale is a premium-quality product with Indian Origin. This Oil is clear, light-yellow liquid, almost colourless with characteristic odor. This is a high demand product for pharmaceutical industries, cosmetics, including hair care, skin care, and oral care products.
+              Sesame oil, also known as sesame seed oil, is extracted from the seeds of the sesame plant (Sesamum indicum) through cold pressed method and Solvent extraction. Our Sesame Oil manufacturer is a premium-quality product with Indian Origin. This Oil is clear, light-yellow liquid, almost colourless with characteristic odor. This is a high demand product for pharmaceutical industries, cosmetics, including hair care, skin care, and oral care products.
             </p>
             <p class="about-one__text">
               One of the leading Sesame Oil bulk supplier from United States, we take pride in delivering a product free from pesticides and ethylene oxide and ensure that our customers receive the purest and safest oil in all possibilities. Sesame oil is rich in unsaturated fatty acids, including omega-6 and omega-9 and antioxidants which makes it a high demanded product for making injections and also due to its moisturizing, nourishing, and protective properties, it is popular for use in used in skincare and haircare products.
