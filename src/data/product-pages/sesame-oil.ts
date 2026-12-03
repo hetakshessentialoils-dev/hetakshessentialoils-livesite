@@ -485,7 +485,7 @@ export const htmlPage: ProductPageHtml = {
   <div class="container">
     <div class="section-title ">
       <h2 class="section-title__title">
-        Bulk Exporters and manufacturer of Pharma Grade Quality Sesame Oil
+        Pharmaceutical Grade Sesame Oil – BP & USP
       </h2>
     </div>
     <div class="row">
@@ -649,23 +649,23 @@ export const htmlPage: ProductPageHtml = {
 
 export const faqs: FaqItem[] = [
   {
-    question: "What packaging options do you offer for Sesame Oil?",
-    answer: "We offer Sesame Oil in 25 kg and 180 kg HDPE drums for bulk orders.",
+    question: "Who is a Sesame Oil manufacturer in India supplying bulk quantities to the USA?",
+    answer: "We manufacture Sesame Oil in India and supply bulk quantities to businesses across the United States and other international markets.",
   },
   {
-    question: "Do you offer Sesame Oil in BP Grade?",
-    answer: "Yes, we offer Sesame Oil in BP Grade. As a manufacturer, we provide different grades based on customer needs.",
+    question: "What packaging options are available for bulk Sesame Oil?",
+    answer: "Sesame Oil is available in 25 kg and 180 kg HDPE or GI drums, depending on product requirements and packaging availability.",
   },
   {
-    question: "Is your Sesame Oil available at a competitive price?",
-    answer: "Yes, we offer competitive wholesale prices based on order quantity and specifications.",
+    question: "Do you offer Pharmaceutical Grade Sesame Oil?",
+    answer: "Yes, we offer Sesame Oil grades according to applicable BP and USP requirements, subject to product specifications and supporting documentation.",
   },
   {
-    question: "Can you provide large quantities of Sesame Oil?",
-    answer: "Yes, we can supply one ton or more of Sesame Oil. We work with distributors and businesses worldwide.",
+    question: "What extraction methods are used for Sesame Oil?",
+    answer: "Sesame Oil can be obtained through cold pressing and solvent extraction. The available method depends on the required product grade and specifications.",
   },
   {
-    question: "What is your lead time for large Sesame Oil orders?",
-    answer: "Most orders are dispatched within 2–7 days after confirmation. As a reliable supplier, we ensure timely delivery.",
+    question: "Do you provide COA and MSDS for Sesame Oil?",
+    answer: "Yes, relevant product documentation, including COA and MSDS, can be requested for available Sesame Oil grades.",
   },
 ];
