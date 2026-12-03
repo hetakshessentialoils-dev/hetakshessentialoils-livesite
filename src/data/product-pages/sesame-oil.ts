@@ -141,7 +141,7 @@ export const htmlPage: ProductPageHtml = {
           <div class="product-content-right">
             <div class=" wow slideInRight animated" data-wow-delay="100ms">
               <h2 class="section-title__title">
-                Wholesale Supplier of Sesame Oil Bulk Manufacturer in India Supplying from United States
+                Pure and Natural Sesame Oil for Bulk Buyers
               </h2>
               <p class="mb-3">
                 Sesame oil is a rich source of unsaturated fatty acids, primarily oleic and linoleic acids, which together account for about 80-85% of its total fatty acid content and contribute to its nutritional value and health benefits.
