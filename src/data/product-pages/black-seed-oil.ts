@@ -94,7 +94,7 @@ export const landing: ProductLanding = {
     heading: "Manufacturer of 100% Pure & Natural Black Seed Oil",
     bgImage: "/assets/images/products/single-product/black-cumin-seed-oil/Black-seed-oil-manufacturers.webp",
     paragraphs: [
-      "We manufacture premium-quality Black Seed Oil in India and supply bulk quantities to businesses across the United States. Our Black Seed Oil is available in different Thymoquinone grades, including concentrations of up to 20%, to meet the requirements of cosmetic, personal care, nutraceutical and other industrial applications.",
+      "We manufacturer premium-quality Black Seed Oil in India and supply bulk quantities to businesses across the United States. Our Black Seed Oil is available in different Thymoquinone grades, including concentrations of up to 20%, to meet the requirements of cosmetic, personal care, nutraceutical and other industrial applications.",
       "As a leading Indian Manufacturer & Global Exporter, we offer documented thymoquinone concentrations alongside a wider portfolio of essential, spice, floral, and carrier oils. Applicable products are available in grades complying with supported IP, BP, EP, USP, and JP specifications.",
       "Our major clients include top-ranked nutraceutical, pharmaceutical, flavor & fragrance, oral & personal care, Ayurvedic, and FMCG companies in India and around the globe.",
     ],
