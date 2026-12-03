@@ -703,7 +703,7 @@ export const htmlPage: ProductPageHtml = {
       <div class="row">
         <div class="col-md-12">
           <p>
-            At Hetaksh Essential Oils, we manufacture Peppermint Oil in India and supply it in bulk to businesses across the USA and other markets. We understand that every buyer has different requirements, whether it is product quality, quantity, or regular supply. Our focus is to provide Peppermint Oil that meets business requirements and helps our customers maintain consistency in their products.
+            At Hetaksh Essential Oils, we manufacturer Peppermint Oil in India and supply it in bulk to businesses across the USA and other markets. We understand that every buyer has different requirements, whether it is product quality, quantity, or regular supply. Our focus is to provide Peppermint Oil that meets business requirements and helps our customers maintain consistency in their products.
           </p>
           <p>
             We are a bulk supplier of Peppermint Oil and provide documented grades for commercial applications. As a direct Peppermint Oil manufacturer in India, we export bulk essential oils and over 200 natural botanical products to B2B buyers in the USA, Europe, and 40+ countries worldwide. We are one of the largest cultivators and exporters with ISO 9001:2015 & GMP accreditation. We are a government-recognized Export House and exporting our Products to almost 40+ countries worldwide.
