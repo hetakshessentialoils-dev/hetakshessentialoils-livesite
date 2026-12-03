@@ -460,7 +460,7 @@ export const htmlPage: ProductPageHtml = {
   <div class="container">
     <div class="section-title ">
       <h2 class="section-title__title">
-        Wholesale Distributors and Global Exporters Castor Oil
+        Manufacturer of Castor Oil in India and Bulk Exporter in US
       </h2>
     </div>
     <div class="row">
