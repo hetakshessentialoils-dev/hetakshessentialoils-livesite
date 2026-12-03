@@ -87,7 +87,7 @@ export const landing: ProductLanding = {
     heading: "Manufacturer of Saw Palmetto Oil in India",
     bgImage: "/assets/images/products/single-product/Saw-Palmetto-Oil/saw-Palmetto-oil-bulk.webp",
     paragraphs: [
-      "At Hetaksh Essential Oils, we manufacturer Saw Palmetto Oil and supply Saw Palmetto Extract in bulk for businesses across the USA and international markets. Our products are developed for commercial buyers seeking consistent quality, reliable specifications and dependable bulk supply.",
+      "At <a href="/">Hetaksh Essential Oils</a>, we manufacturer Saw Palmetto Oil and supply Saw Palmetto Extract in bulk for businesses across the USA and international markets. Our products are developed for commercial buyers seeking consistent quality, reliable specifications and dependable bulk supply.",
       "We offer different product grades with relevant quality documentation, including COA and MSDS, to help buyers select the right specifications for their manufacturing and formulation requirements.",
     ],
     uspLeft: [
