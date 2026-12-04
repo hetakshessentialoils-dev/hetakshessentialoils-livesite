@@ -2,9 +2,9 @@ import type { FaqItem, ProductPageHtml } from "@/lib/types";
 
 export const htmlPage: ProductPageHtml = {
   slug: "argan-oil",
-  title: "Argan Oil Wholesale and Bulk Supplier in USA",
-  seoTitle: "Argan Oil Wholesale and Bulk Supplier in USA",
-  seoDescription: "Hetaksh Essential Oils is an Indian manufacturer and wholesale supplier of pure Argan Oil, offering reliable bulk supply to B2B buyers across the US.",
+  title: "Argan Oil Manufacturer in India & Bulk Supplier in US",
+  seoTitle: "Argan Oil Manufacturer in India & Bulk Supplier in US",
+  seoDescription: "Hetaksh Essential Oils is a trusted Argan Oil Manufacturer in India and Bulk Supplier in US, offering pure and natural Argan Oil for wholesale buyers.",
   category: "carrier-oils",
   categoryName: "Carrier Oils",
   html: `
@@ -16,16 +16,16 @@ export const htmlPage: ProductPageHtml = {
         <div class="col-xl-7 col-lg-7 col-md-6 ">
           <div class="about-one__left wow slideInLeft animated" data-wow-delay=" 100ms">
             <h1 class="section-title__title" style="color:black">
-              Argan oil Bulk Supplier
+              Natural Argan oil Manufacturer in India & US Bulk Supplier
             </h1>
             <p class="about-one__text">
-              Argan oil is a highly versatile and sought-after product, especially in the wellness and culinary industries. Derived from the kernels of the argan tree, native to Morocco, argan oil contains essential fatty acids, antioxidants, and vitamin E. Its nourishing attributes make it an ideal ingredient for moisturizing skin and hair, as well as for gourmet cooking. As a trusted <b>wholesale supplier of Argan Oil</b>, Hetaksh Essential Oils ensures the highest quality and consistency, supplying this valuable oil to clients worldwide.
+              Argan oil is a highly versatile and sought-after product, especially in the wellness and culinary industries. Derived from the kernels of the argan tree, native to Morocco, argan oil contains essential fatty acids, antioxidants, and vitamin E. Its nourishing attributes make it an ideal ingredient for moisturizing skin and hair, as well as for gourmet cooking. As a trusted <b>bulk supplier of Argan Oil</b>, Hetaksh Essential Oils ensures the highest quality and consistency, supplying this valuable oil to clients worldwide.
             </p>
             <p class="about-one__text">
               The cold pressing method we use ensures that the oil retains its natural nutrients, giving it a pale-yellow color and a mild, characteristic odor. Our dedication to maintaining purity and quality has positioned us as a leading Argan oil bulk supplier in USA, catering to the rising demand for natural and effective beauty and health products.
             </p>
             <p class="about-one__text">
-              For larger-scale buyers, Hetaksh Essential Oils also operates as an <b>Argan oil bulk manufacturer</b>, offering cost-effective bulk purchasing options. This allows businesses to maintain a reliable supply of premium argan oil for use in skincare, hair care, and even culinary applications, making us a go-to source for companies looking for top-quality argan oil in bulk quantities.
+              For larger-scale buyers, Hetaksh Essential Oils also operates as an <b>Argan oil manufacturer in India</b>, offering cost-effective bulk purchasing options. This allows businesses to maintain a reliable supply of premium argan oil for use in skincare, hair care, and even culinary applications, making us a go-to source for companies looking for top-quality argan oil in bulk quantities.
             </p>
             <h4 class="mb-4">
               Available packaging: 25 kg and 180 kg HDPE and GI Drums
