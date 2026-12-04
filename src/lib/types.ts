@@ -100,8 +100,6 @@ export type ProductLanding = {
     uspRight: string[];
   };
   aim: { image: string; imageAlt: string; aim: string; customers: string };
-  /** Product information table, shown before the FAQ. */
-  infoTable?: CleanProductInfoTable;
   seoTitle: string;
   seoDescription: string;
 };

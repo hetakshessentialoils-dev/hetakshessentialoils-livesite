@@ -1,4 +1,3 @@
-import { InfoTable } from "@/components/CleanProductPage";
 import { ContactForm } from "@/components/ContactForm";
 import { FAQSection } from "@/components/FAQSection";
 import { getProductFaqs } from "@/data/product-faqs";
@@ -14,7 +13,6 @@ export function ProductLanding({ data }: { data: ProductLandingData }) {
   const DocumentsHeading = outline.next();
   const WholesaleHeading = outline.next();
   const UspHeading = outline.next();
-  const InfoTableHeading = data.infoTable ? outline.next() : "h4";
   const FaqHeading = faqs?.length ? outline.next() : "h4";
 
   return (
@@ -282,14 +280,6 @@ export function ProductLanding({ data }: { data: ProductLandingData }) {
           </div>
         </div>
       </section>
-
-      {data.infoTable ? (
-        <section className="cp-info-tables pt-5">
-          <div className="container">
-            <InfoTable table={data.infoTable} headingAs={InfoTableHeading} />
-          </div>
-        </section>
-      ) : null}
 
       {faqs?.length ? <FAQSection faqs={faqs} headingAs={FaqHeading} /> : null}
     </>
