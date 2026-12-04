@@ -12,7 +12,7 @@ export const page: CleanProductPage = {
   specsTitle: "Product Specifications",
   paragraphs: [
     "Ajwain Oil is a premium quality essential oil extracted from the seeds of Trachyspermum ammi using the steam distillation method. As a bulk manufacturer and distributor of high-quality Ajwain Oil, we supply 100% pure and natural oil to customers worldwide. Ajwain belongs to the Apiaceae family and is native to Egypt. Commonly known as carom seeds, It is an important spice used in Indian kitchens and many cuisines across the world. Ajwain Oil is a light orange to reddish-brown liquid with a strong, warm, spicy, and medicinal aroma. It contains important natural constituents such as thymol, carvacrol, terpinene, dipentene, terpinolene, and limonene. The seeds are naturally rich in calcium, minerals, protein, carbohydrates, healthy fats, and iron. Our therapeutic-grade Ajwain Oil is a natural antioxidant with antimicrobial and purifying properties. It is widely used in cosmetic applications, skincare products, hair care formulations, personal care products, massage oils, and wellness formulations.",
-   "We process our Ajwain Oil through the steam distillation method to maintain its purity and quality. As a trusted <b>Ajwain oil wholesale supplier</b>, we export bulk quantities to the UK, Australia, USA, Canada, the Middle East, and many other countries worldwide.",
+   "We process our Ajwain Oil through the steam distillation method to maintain its purity and quality. As a trusted <b>Ajwain oil manufacturer in India</b>, we export bulk quantities to the UK, Australia, USA, Canada, the Middle East, and many other countries worldwide.",
   ],
   coa: "/assets/images/products/spice-oil/COA/AJOWAN OIL COA.pdf",
   msds: "/assets/images/products/spice-oil/MSDS/AJWAIN OIL MSDS.pdf",
@@ -24,7 +24,7 @@ export const page: CleanProductPage = {
       coa: "/assets/images/products/Hydrosol/COA/AJWAIN HYDROSOL COA.pdf",
       msds: "/assets/images/products/Hydrosol/MSDS/Ajowan Oil Hydrosol MSDS.pdf",
       paragraphs: [
-        "Ajwain Hydrosol, also known as Ajwain Arak, is a fragrant water-based distillate produced during the steam distillation of carom seeds. As a leading bulk manufacturer and exporter, we supply premium quality Ajwain Hydrosol for aromatherapy, skincare, hair care, digestive support, and personal care industries. This botanical water contains thymol, one of its major active constituents, which is known for its natural antiseptic, germicidal, antispasmodic, and antifungal properties.",
+        "Ajwain Hydrosol, also known as Ajwain Arak, is a fragrant water-based distillate produced during the steam distillation of carom seeds. As a leading manufacturer and bulk exporter, we supply premium quality Ajwain Hydrosol for aromatherapy, skincare, hair care, digestive support, and personal care industries. This botanical water contains thymol, one of its major active constituents, which is known for its natural antiseptic, germicidal, antispasmodic, and antifungal properties.",
         "Ajwain Hydrosol is generally a clear to slightly cloudy liquid with a colorless to very pale yellow appearance. It has a fresh, warm, spicy, and herbaceous aroma that closely resembles fresh ajwain seeds. We provide a Certificate of Analysis (COA) with every batch to verify the composition and quality of our hydrosol. Our hydrosol is supplied in bulk with reliable packaging and worldwide logistics for cosmetic, herbal, and wellness manufacturers.",
       ],
     },
