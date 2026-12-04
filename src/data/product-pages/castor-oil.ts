@@ -3,7 +3,7 @@ import type { FaqItem, ProductPageHtml } from "@/lib/types";
 export const htmlPage: ProductPageHtml = {
   slug: "castor-oil",
   title: "Castor Oil Manufacturer in India & Bulk Export in US",
-  seoTitle: "Castor Oil Manufacturer in India & Bulk Export in US",
+  seoTitle: "Castor Oil Manufacturer in India & Bulk Supplier in US",
   seoDescription: "Hetaksh Essential Oils is a Castor Oil Manufacturer in India and Bulk Supplier in the US, offering premium-quality castor oil at competitive prices for B2B buyers.",
   category: "carrier-oils",
   categoryName: "Carrier Oils",
