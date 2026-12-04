@@ -37,7 +37,7 @@ export const page: CleanProductPage = {
     },
   ],
   seoTitle: "Ajwain Essential Oil Supplier | Bulk Export to US & Egypt",
-  seoDescription: "Hetaksh Essential Oils is a Ajwain Oil Manufacturer in India, serving bulk wholesale buyers across the US and Egypt.",
+  seoDescription: "Hetaksh Essential Oils is a Ajwain Oil Manufacturer in India, serving bulk supplier buyers across the US and Egypt.",
   specs: [
     {
       label: "Product Name",
