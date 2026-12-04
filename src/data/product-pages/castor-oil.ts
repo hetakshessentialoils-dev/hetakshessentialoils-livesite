@@ -26,7 +26,7 @@ export const htmlPage: ProductPageHtml = {
         <div class="col-xl-7 col-lg-7 col-md-6 ">
           <div class="about-one__left wow slideInLeft animated" data-wow-delay=" 100ms">
             <h1 class="section-title__title">
-              Castor Oil Manufacturer in India and Bulk Export in US
+              Castor Oil Manufacturer in India and Bulk Supplier in US
             </h1>
             <p class="about-one__text">
               As a Castor Oil manufacturer in India and bulk supplier in US, we offer the most premium quality Castor Oil cold pressed and injectable carrier Oil. Our Castor oil is extracted from castor seeds by cold pressed method and is used as a laxative, lubricant, and in various industrial applications. Our Castor Oil is available in food, pharmaceutical, and cosmetic grades in India and exported in bulk orders globally. Castor primarily grows in the Mediterranean basin, Eastern Africa, and parts of United States.
@@ -128,7 +128,7 @@ export const htmlPage: ProductPageHtml = {
           <div class="product-content-right">
             <div class=" wow slideInRight animated" data-wow-delay="100ms">
               <h2 class="section-title__title">
-                100% Natural Castor Oil Bulk Supply for US Buyers
+                Pure & Natural Castor Oil Bulk Supply for US Buyers
               </h2>
               <p>
                 <strong>Process of Extraction</strong>
@@ -469,7 +469,7 @@ export const htmlPage: ProductPageHtml = {
           We are Castor Oil premium bulk suppliers & distributors globally reaching more than 40+ countries with our carrier Oil. Our Castor Oil which is 100% plant extracted & pure carrier oil and supplied to various Pharmaceutical & Cosmetic Industries. We are one of the known and trusted bulk exporters of Castor Oil and deal in 200+ products. Currently we are exporting to more than 40 countries globally. We are one of the largest cultivators and exporters with ISO 9001:2015 & GMP accreditation. We take pride in sourcing our castor seeds ethically, supporting our local farmers.
         </p>
         <p>
-          From nutraceutical giants to personal care innovators, Hetaksh Essential Oils is a trusted supplier to leading brands across industries—pharmaceuticals, fragrances, ayurveda, FMCG, and more. We stay true to our roots by sourcing 100% natural, farm-direct raw materials, and ensure world-class quality through strict manufacturing standards. Our products comply with major pharmacopoeias like IP, BP, EP, USP, and JP, and we’re happy to customize formulations to meet your exact needs. Explore more about us and our products on our website -You may visit our website, www.hetakshessentialoils.com for our company’s profile and product details.
+          From nutraceutical giants to personal care innovators, <a href="/">Hetaksh Essential Oils</a> is a trusted supplier to leading brands across industries—pharmaceuticals, fragrances, ayurveda, FMCG, and more. We stay true to our roots by sourcing 100% natural, farm-direct raw materials, and ensure world-class quality through strict manufacturing standards. Our products comply with major pharmacopoeias like IP, BP, EP, USP, and JP, and we’re happy to customize formulations to meet your exact needs. Explore more about us and our products on our website -You may visit our website, www.hetakshessentialoils.com for our company’s profile and product details.
         </p>
       </div>
     </div>
@@ -607,13 +607,13 @@ export const htmlPage: ProductPageHtml = {
                 Our Aim
               </h2>
               <p class="mb-3">
-                While standing high in the market of oils, Hetaksh a well-reputed brand is visionary in providing turnkey needs of high-end projects in a short time. Our core aim is to become a well-reputed brand with the ability to take on and fulfill end-to-end projects for major pharmaceutical companies. With our services, we want to serve the market effectively.
+                Our aim is to provide dependable Castor Oil sourcing and bulk supply solutions to businesses across different industries. We focus on maintaining consistent product specifications, responsible raw material sourcing and controlled manufacturing practices. By understanding the requirements of pharmaceutical, cosmetic and industrial buyers, we work to support their procurement needs through suitable grades, bulk packaging and relevant technical documentation.
               </p>
               <h2 class="section-title__title">
                 Our Customers
               </h2>
               <p>
-                We aim to supply our product in bulk and with this in mind, we strive to connect with the major players in the pharmaceutical industry. To us, our customers are the managers and the evangelist of our services and we will ensure the high-end services to them in one go. We will make sure to provide quality products to our services. At last, happy customers means happy Hetaksh!
+                We work with B2B customers who require Castor Oil for commercial manufacturing and distribution. Our customer base includes pharmaceutical companies, cosmetic manufacturers, personal care brands, soap producers, industrial buyers, wholesalers and international distributors. We understand that every business has different procurement requirements, so we support buyers with product specifications, bulk order coordination, packaging options and export documentation.
               </p>
             </div>
           </div>
@@ -627,23 +627,23 @@ export const htmlPage: ProductPageHtml = {
 
 export const faqs: FaqItem[] = [
   {
-    question: "Are Castor Oil samples paid or free?",
-    answer: "We offer both paid and free samples. The sample policy depends on the bulk order quantity.",
+    question: "Are you a Castor Oil manufacturer in India?",
+    answer: "Yes, we manufacturer and supply Castor Oil in India for pharmaceutical, cosmetic, personal care and industrial applications.",
   },
   {
-    question: "Do you supply Castor Oil internationally?",
-    answer: "Yes, we supply Castor Oil to customers in more than 40 countries. As a trusted supplier, we support global shipments.",
-  },
-  {
-    question: "What is the odor of Castor Oil?",
-    answer: "Castor Oil has a mild and natural odor. As a manufacturer, we ensure consistent quality in every batch.",
-  },
-  {
-    question: "Can I purchase Castor Oil at a competitive price?",
-    answer: "Yes, we offer competitive wholesale prices based on quantity and specifications.",
+    question: "Do you supply Castor Oil in bulk to US buyers?",
+    answer: "Yes, we support bulk Castor Oil requirements for US importers, wholesalers, distributors and manufacturers.",
   },
   {
     question: "What grades of Castor Oil are available?",
-    answer: "We offer Castor Oil in IP Grade and BP Grade. We also work with distributors and businesses with different requirements.",
+    answer: "We offer Castor Oil in different grades, including IP and BP, subject to product specifications and availability. Other requirements can be discussed with our team.",
+  },
+  {
+    question: "Can you provide COA and MSDS for Castor Oil?",
+    answer: "Yes, COA and MSDS documentation is available to support product evaluation and bulk procurement requirements.",
+  },
+  {
+    question: "Can I request a Castor Oil sample before placing a bulk order?",
+    answer: "Yes, sample options are available. Sample availability and charges depend on the product requirements and proposed order quantity.",
   },
 ];
