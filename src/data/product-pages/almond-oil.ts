@@ -2,7 +2,7 @@ import type { FaqItem, ProductPageHtml } from "@/lib/types";
 
 export const htmlPage: ProductPageHtml = {
   slug: "almond-oil",
-  title: "Almond Oil Manufacturer & Suppliers In US",
+  title: "Almond Oil Manufacturer & Supplier In US",
   seoTitle: "Almond Oil Manufacturer in India & Supplier in US",
   seoDescription: "Hetaksh Essential Oils is an Almond Oil Manufacturer in India and Bulk Supplier in US, offering quality almond oil for B2B buyers.",
   category: "essential-oils",
