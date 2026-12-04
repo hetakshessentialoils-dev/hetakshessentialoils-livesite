@@ -423,10 +423,10 @@ export const htmlPage: ProductPageHtml = {
                           <div class="row">
                             <div class="col-md-12">
                               <p>
-                                We are pleased to introduce Hetaksh Essential Oils as “Argan Oil Bulk Supplier“, a supplier and exporter of Essential Oils, Carrier Oils, Spice Oils, Floral Oils and Hydrosol etc.
+                                We are pleased to introduce Hetaksh Essential Oils as “Argan Oil Bulk“, a supplier and exporter of Essential Oils, Carrier Oils, Spice Oils, Floral Oils and Hydrosol etc.
                               </p>
                               <p>
-                                We are a bulk supplier of Argan Oil. We provide Argan Oil in documented product grades. We are a leading Argan Oil suppliers and we also supply more than 200 products. Currently we are exporting to more than 40+ countries worldwide. We are one of the largest cultivators and exporters with ISO 9001:2015 & GMP accreditation. We are a government-recognized Export House and exporting our Products to more than 40+ countries worldwide.
+                                We are a bulk manufacturer of Argan Oil. We provide Argan Oil in documented product grades. We are a leading Argan Oil suppliers and we also supply more than 200 products. Currently we are exporting to more than 40+ countries worldwide. We are one of the largest cultivators and exporters with ISO 9001:2015 & GMP accreditation. We are a government-recognized Export House and exporting our Products to more than 40+ countries worldwide.
                               </p>
                               <p>
                                 We are supplying our Products to top ranked Nutraceutical Companies, Pharmaceuticals Companies, Flavor & Fragrance houses, Oral & Personal Care Companies, Tobacco Manufacturers, Ayurvedic Companies and FMCG manufacturers in India and round the Globe.
