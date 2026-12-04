@@ -87,7 +87,7 @@ function ContentSection({
   );
 }
 
-function InfoTable({ table, headingAs: Heading }: { table: CleanProductInfoTable; headingAs: OutlineTag }) {
+export function InfoTable({ table, headingAs: Heading }: { table: CleanProductInfoTable; headingAs: OutlineTag }) {
   const labelHeader = table.labelHeader ?? "Product Detail";
   const valueHeader = table.valueHeader ?? "Information";
   const extraHeaders = table.extraHeaders ?? [];

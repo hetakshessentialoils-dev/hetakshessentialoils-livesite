@@ -2321,3 +2321,13 @@ form.search-box {
   font-size: 20px;
   color: #223438;
 }
+
+/* Home: Popular Product Categories cards, left-aligned copy */
+#product-carousel .project-six__content {
+  text-align: left;
+}
+
+#product-carousel .project-six__title:before {
+  right: auto;
+  margin: 0;
+}
