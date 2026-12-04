@@ -259,7 +259,7 @@ export const htmlPage: ProductPageHtml = {
                             <div class="col-xl-7 col-lg-6 col-md-6">
                               <div class="product-content-left wow slideInLeft animated animated" data-wow-delay="100ms">
                                 <h2 class="section-title__title">
-                                  Properties of Argan Oil Wholesale Supplier
+                                  Properties of Argan Oil for Bulk Supplier
                                 </h2>
                                 <br>
                                 <p class="about-one__text">
@@ -277,7 +277,7 @@ export const htmlPage: ProductPageHtml = {
                                 </p>
                                 <br>
                                 <p>
-                                  If you're looking for Argan oil in bulk, Hetaksh Essential Oils emerges as the best option, offering pure Argan oil at wholesale prices. As reputable <b>Argan Oil manufacturers</b> specialising in Argan oil bulk orders, we prioritize providing the highest premium and undiluted quality. Reputation, product quality, and competitive pricing are our priorities, ensuring a fair deal on your Argan oil purchase. Trust Hetaksh Essential Oils for your Argan oil bulk needs and experience excellence in quality and service.
+                                  If you're looking for Argan oil in bulk, Hetaksh Essential Oils emerges as the best option, offering pure Argan oil at wholesale prices. As reputable <b>Argan Oil manufacturer</b> specialising in Argan oil bulk orders, we prioritize providing the highest premium and undiluted quality. Reputation, product quality, and competitive pricing are our priorities, ensuring a fair deal on your Argan oil purchase. Trust Hetaksh Essential Oils for your Argan oil bulk needs and experience excellence in quality and service.
                                 </p>
                                 </br>
                               </div>
@@ -417,7 +417,7 @@ export const htmlPage: ProductPageHtml = {
                         <div class="container">
                           <div class="section-title ">
                             <h2 class="section-title__title">
-                              Bulk Argan Oil Manufacturer & Wholesale Supplier
+                              Pure & Natural Argan Oil for Bulk Buyers
                             </h2>
                           </div>
                           <div class="row">
@@ -435,7 +435,7 @@ export const htmlPage: ProductPageHtml = {
                                 With strict procurement of 100% Natural and Genuine raw material directly from the farmers and stringent manufacturing & quality control methods we can supply products in grades complying with applicable IP, BP, EP, USP, and JP specifications. We can also customize our Products as per quality requirements and specifications of the customers.
                               </p>
                               <p>
-                                You may visit our website Hetaksh Essential Oils for our Company’s Profile and Product details.
+                                You may visit our website <a href="/">Hetaksh Essential Oils</a> for our Company’s Profile and Product details.
                               </p>
                             </div>
                           </div>
@@ -576,13 +576,13 @@ export const htmlPage: ProductPageHtml = {
                                       Our Aim
                                     </h2>
                                     <p class="mb-3">
-                                      While standing high in the market of oils, Hetaksh a well-reputed brand is visionary in providing turnkey needs of high-end projects in a short time. Our core aim is to become a well-reputed brand with the ability to take on and fulfill end-to-end projects for major pharmaceutical companies. With our services, we want to serve the market effectively.
+                                      Our aim is to provide dependable Argan Oil manufacturing and bulk supply solutions for businesses in the cosmetic and personal care industries. We focus on product consistency, quality testing and suitable procurement support to meet the requirements of skincare brands, haircare manufacturers and wholesale buyers. Through controlled processing and proper documentation, we work to build long-term B2B sourcing relationships with domestic and international customers.
                                     </p>
                                     <h2 class="section-title__title">
                                       Our Customers
                                     </h2>
                                     <p>
-                                      We aim to supply our product in bulk and with this in mind, we strive to connect with the major players in the pharmaceutical industry. To us, our customers are the managers and the evangelist of our services and we will ensure the high-end services to them in one go. We will make sure to provide quality products to our services. At last, happy customers means happy Hetaksh!
+                                      Our Argan Oil is supplied to businesses involved in cosmetic formulation, personal care manufacturing and wholesale distribution. We work with skincare brands, haircare companies, lotion and cream manufacturers, natural beauty product developers, importers and distributors. We understand that every buyer has different requirements, so we support customers with product specifications, bulk packaging, technical documents and order coordination.
                                     </p>
                                   </div>
                                 </div>
@@ -596,23 +596,23 @@ export const htmlPage: ProductPageHtml = {
 
 export const faqs: FaqItem[] = [
   {
-    question: "Are you a bulk supplier of Argan Oil?",
-    answer: "Yes, we supply Argan Oil in bulk quantities to cosmetic and personal care manufacturers.",
+    question: "Are you an Argan Oil manufacturer in India?",
+    answer: "Yes, we manufacturer and supply Argan Oil in bulk quantities for cosmetic, skincare and personal care manufacturers.",
   },
   {
-    question: "What is the color of Argan Oil?",
-    answer: "Our Argan Oil is golden yellow to light yellow in color. We maintain consistent quality throughout our bulk supply.",
+    question: "Do you supply Argan Oil in bulk to US buyers?",
+    answer: "Yes, we support bulk Argan Oil requirements for US importers, wholesalers, distributors and cosmetic manufacturers.",
   },
   {
-    question: "Is your Argan Oil suitable for cosmetic products?",
-    answer: "Yes, our premium-quality Argan Oil is widely used in skincare and haircare products.",
+    question: "What is the botanical name of Argan Oil?",
+    answer: "The botanical name of Argan Oil is Argania spinosa. The oil is obtained from the kernels of the Argan tree.",
   },
   {
-    question: "Do you also provide natural or essential oils?",
-    answer: "Yes, we are a bulk manufacturer of essential and natural oils of various types like patchouli, germanium, lavender, niaouli, neem and many more.",
+    question: "What packaging options are available for bulk Argan Oil?",
+    answer: "We offer 25 kg and 180 kg HDPE and GI drum packaging options. Buyers can confirm suitable packaging according to their requirements.",
   },
   {
-    question: "What is your MOQ for Argan Oil?",
-    answer: "The minimum order quantity (MOQ) for Argan Oil is 25 kg. Please contact us for Argan Oil bulk requirements.",
+    question: "Is your Argan Oil suitable for cosmetic and skincare formulations?",
+    answer: "Yes, our Argan Oil is suitable for cosmetic and personal care applications, including skincare, haircare, moisturizers and massage oil formulations, according to the applicable product grade.",
   },
 ];
