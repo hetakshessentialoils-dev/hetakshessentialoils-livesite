@@ -82,8 +82,8 @@ export const page: CleanProductPage = {
     },
   ],
   variants: [],
-  seoTitle: "Aloe Vera Oil Wholesale & Bulk Supplier in US",
-  seoDescription: "Hetaksh Essential Oils manufactures Aloe Vera Oil in India, supplying bulk quantities to US wholesale, distributors, and B2B buyers at competitive prices.",
+  seoTitle: "Aloe Vera Oil Manufacturer in India & Bulk Supplier in US",
+  seoDescription: "Hetaksh Essential Oils is an Aloe Vera Oil Manufacturer in India & Bulk Supplier in US, offering pure, natural aloe vera oil for B2B buyers.",
 };
 
 export const faqs: FaqItem[] = [
