@@ -10,7 +10,7 @@ export const page: CleanProductPage = {
   imageAlt: "Natural Amla Oil",
   paragraphs: [
     "Amla Oil is a premium quality natural oil derived from Indian Gooseberry, a highly nutritious fruit known for its sweet taste with a distinctive sour flavour. The fruit is greenish-yellow in colour and is traditionally respected in US as a symbol of nature and wellness. Our Amla Oil is extracted using the cold-pressed process from carefully selected fruits of Phyllanthus emblica. It is a rich source of vitamin C, tannins, flavonoids, ellagic acid, and other natural antioxidants that support cosmetic and wellness formulations.",
-    "The seeds naturally contain linolenic acid and omega-3 fatty acids, while the fruits, leaves, roots, and stems are valued for their beneficial properties. Our <b>bulk Amla Oil</b> is soluble in alcohol and insoluble in water, making it suitable for various cosmetic formulations. It nourishes the scalp, reduces hair breakage, improves hair texture, and promotes healthy-looking skin. As a trusted bulk supplier in United States/India, we offer pure quality Amla Oil for cosmetic, pharmaceutical, personal care, and wellness brands worldwide.",
+    "The seeds naturally contain linolenic acid and omega-3 fatty acids, while the fruits, leaves, roots, and stems are valued for their beneficial properties. Our Amla Oil is soluble in alcohol and insoluble in water, making it suitable for various cosmetic formulations. It nourishes the scalp, reduces hair breakage, improves hair texture, and promotes healthy-looking skin. As a trusted Amla oil <b>bulk supplier in United States</b>, we offer pure quality Amla Oil for cosmetic, pharmaceutical, personal care, and wellness brands worldwide.",
   ],
   specsTitle: "Product Specifications",
   specs: [
@@ -56,9 +56,9 @@ export const page: CleanProductPage = {
       ],
     },
     {
-      title: "Amla Oil Wholesale Supplier | Quality Assurance & Worldwide Export",
+      title: "Amla Oil Manufacturer in India | Quality Assurance & Worldwide Export",
       paragraphs: [
-        "We <b>manufacture Amla Oil</b> from carefully selected natural fruits without adding preservatives, artificial fragrances, chemicals, fillers, or synthetic additives. Our Amla oil is widely used by cosmetic manufacturers, skincare brands, Ayurvedic companies, wellness brands, and personal care product manufacturers. Rich in essential fatty acids and natural antioxidants, Amla Oil is one of the most respected botanical ingredients in Ayurvedic and modern cosmetic formulations. It is particularly suitable for bulk hair and scalp formulations because it helps reduce stress on hair follicles while supporting natural hair pigmentation and healthier-looking hair.",
+        "We Amla Oil from carefully selected natural fruits without adding preservatives, artificial fragrances, chemicals, fillers, or synthetic additives. Our Amla oil is widely used by cosmetic manufacturers, skincare brands, Ayurvedic companies, wellness brands, and personal care product manufacturers. Rich in essential fatty acids and natural antioxidants, Amla Oil is one of the most respected botanical ingredients in Ayurvedic and modern cosmetic formulations. It is particularly suitable for bulk hair and scalp formulations because it helps reduce stress on hair follicles while supporting natural hair pigmentation and healthier-looking hair.",
         "Every batch undergoes strict laboratory testing to ensure purity, consistency, and quality before dispatch. We provide complete documentation, including COA, MSDS, TDS, Allergen Declaration, Non-GMO Declaration, GMP, ISO, FSSAI, Halal, and Kosher certifications. Our secure packaging and reliable logistics network allow us to export bulk quantities worldwide with consistent quality and timely deliveries.",
       ],
     },
