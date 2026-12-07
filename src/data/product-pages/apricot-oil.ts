@@ -9,7 +9,7 @@ export const page: CleanProductPage = {
   image: "/assets/images/products/Carrier-Oils/Apricot-Oil.webp",
   imageAlt: "Apricot Kernel Oil",
   paragraphs: [
-    "Apricot Oil is a lightweight carrier oil extracted from the dried kernels of the apricot fruit (Prunus armeniaca) using the cold-pressed method. Known for its similarity to almond oil, this premium carrier oil is valued for its fast absorption, light texture, and excellent moisturizing properties. As a leading <b>Apricot oil bulk manufacturer</b> and exporter, we supply 100% pure and natural Apricot Kernel Oil to cosmetic, skincare, pharmaceutical, aromatherapy, and wellness industries worldwide.",
+    "Apricot Oil is a lightweight carrier oil extracted from the dried kernels of the apricot fruit (Prunus armeniaca) using the cold-pressed method. Known for its similarity to almond oil, this premium carrier oil is valued for its fast absorption, light texture, and excellent moisturizing properties. As a leading <b>Apricot oil manufacturer in India</b> and bulk exporter in US, we supply 100% pure and natural Apricot Kernel Oil to cosmetic, skincare, pharmaceutical, aromatherapy, and wellness industries worldwide.",
     "Rich in antioxidants and vitamins such as vitamin E and vitamin K, Apricot Kernel Oil is widely used in premium formulations for its nourishing and soothing benefits. It is a pale yellow to golden yellow oil with a mild characteristic aroma that blends easily with other carrier and essential oils. Our oil is produced from carefully selected apricot kernels and meets international quality standards. Suitable for sensitive skin, dry skin, and hair care formulations, our Apricot Oil is available in bulk quantities with consistent quality, competitive pricing, and reliable worldwide export services.",
   ],
   specsTitle: "Product Specifications",
@@ -72,9 +72,9 @@ export const page: CleanProductPage = {
       ],
     },
     {
-      title: "Wholesale Apricot Oil Supplier | Packaging, Quality & Global Export",
+      title: "Apricot Oil Manufacturer in India | Packaging, Quality & Global Export",
       paragraphs: [
-        "As a trusted <b>Apricot Oil wholesale supplier</b>, we provide premium quality Apricot Kernel Oil in secure packaging options ranging from 25 kg to 180 kg HDPE drums. Every batch is carefully tested to ensure purity, consistency, and compliance with international quality standards before dispatch. We supply complete quality documentation, including COA, MSDS, Technical Data Sheet (TDS), Allergen Declaration, and Non-GMO Declaration with domestic and international deliveries on request.",
+        "As a trusted <b>Apricot Oil manufacturer in India</b>, we provide premium quality Apricot Kernel Oil in secure packaging options ranging from 25 kg to 180 kg HDPE drums. Every batch is carefully tested to ensure purity, consistency, and compliance with international quality standards before dispatch. We supply complete quality documentation, including COA, MSDS, Technical Data Sheet (TDS), Allergen Declaration, and Non-GMO Declaration with domestic and international deliveries on request.",
         "Our experienced manufacturing team has the capacity to handle large-volume orders while maintaining consistent product quality. We proudly serve cosmetic, pharmaceutical, aromatherapy, wellness, and personal care brands across the world with competitive wholesale pricing. Our strong logistics network enables reliable exports in USA, Canada, UK, Australia and Middle East, and many other countries. We also offer dependable delivery partners, and complete technical documentation required for export. Every shipment is packed carefully to help maintain product quality during transportation and long-distance international shipping.",
       ],
     },
@@ -99,8 +99,8 @@ export const page: CleanProductPage = {
     },
   ],
   variants: [],
-  seoTitle: "Apricot Oil Wholesale, Supplier & Bulk Distributors in AU ",
-  seoDescription: "Hetaksh Essential Oils manufactures pure and natural Apricot Oil in India and supplies bulk quantities to Australia wholesale, supplier and distributors.",
+  seoTitle: "Apricot Oil Manufacturer in India & Global Export ",
+  seoDescription: "Hetaksh Essential Oils is an Apricot Oil Manufacturer in India, offering pure and natural Apricot Oil with bulk supply and global export at competitive prices.",
 };
 
 export const faqs: FaqItem[] = [
