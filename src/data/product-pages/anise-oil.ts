@@ -20,17 +20,17 @@ export const page: CleanProductPage = {
   enquirySource: "Enquiry from Anise Oil Page",
   variants: [
     {
-      title: "Anise Oil Wholesaler Suppliers | USP Grade Anise Essential Oil",
+      title: "Anise Oil Bulk Supplier in US | USP Grade Anise Essential Oil",
       coa: "/assets/images/products/Pharma-Grade-Oils/COA/ANISE OIL USP COA.pdf",
       msds: "/assets/images/products/Pharma-Grade-Oils/MSDS/ANISE OIL MSDS.pdf",
       paragraphs: [
-        "Anise Oil USP is a pharmaceutical-grade essential oil that meets United States Pharmacopeia (USP) standards for quality and purity. As a leading <b>Anise oil wholesaler supplier</b> and distributor, our production and quality are maintained according to GMP and ISO standards. Our company also holds FSSAI, GMP, ISO, Halal, and Kosher certifications to ensure product quality and international compliance.",
+        "Anise Oil USP is a pharmaceutical-grade essential oil that meets Pharmacopeia (USP) standards for quality and purity. As a leading Anise oil <b>bulk supplier in United States</b> and wholesale distributors, our production and quality are maintained according to GMP and ISO standards. Our company also holds FSSAI, GMP, ISO, Halal, and Kosher certifications to ensure product quality and international compliance.",
         "Anise Oil USP is extracted using the steam distillation method and is a clear, colorless to pale yellow liquid with a characteristic licorice-like aroma and taste. It is widely used as a flavouring agent in pharmaceutical digestive mixtures, cough syrups, and medicinal formulations. It is also used in commercial foods, confectionery products, and beverages. Traditionally, anise oil has been associated with applications for asthma, cough, diabetes, gas, digestive discomfort, insomnia, menstrual pain, and hot flashes. It also possesses natural pain-relieving, anti-inflammatory, antibacterial, and insect-repellent properties.",
         "We provide MSDS, MOA, COA, and TDS with every batch. Our products are packed securely in 25 kg and 180 kg HDPE drums with reliable worldwide logistics.",
       ],
     },
     {
-      title: "Anise Hydrosol Manufacturer & Bulk Distributor | Natural and Pure Anise Floral Water",
+      title: "Anise Hydrosol Manufacturer & Bulk Distributors | Natural and Pure Anise Floral Water",
       coa: "/assets/images/products/Hydrosol/COA/ANISE HYDROSOL COA.pdf",
       msds: "/assets/images/products/Hydrosol/MSDS/Anise Oil Hydrosol MSDS.pdf",
       paragraphs: [
