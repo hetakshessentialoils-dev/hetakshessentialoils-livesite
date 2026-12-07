@@ -10,7 +10,7 @@ export const page: CleanProductPage = {
   imageAlt: "Arachis Oil Bulk",
   specsTitle: "Product Specifications",
   paragraphs: [
-    "Arachis oil, also known as peanut oil, is extracted from peanuts (Arachis hypogaea) through cold pressed methods. Our Arachis oil bulk is a healthy cooking oil rich in monounsaturated fats, vitamin E, and antioxidants, offering benefits like supporting heart health, improving skin, and potentially aiding in managing blood sugar levels. This Oil is clear, pale-yellow liquid and have a huge requirement for pharmaceutical industries, Skin and Hair care, cooking etc, As one of the leading <b>Arachis Oil wholesale</b> from the United States, our team ensures that our product is free from pesticides and client safety remains our priority. Arachis oil contains essential nutrients like vitamin E, omega-6 fatty acids, and antioxidants which makes it usable for making injections. Arachis oil's antioxidants and fatty acids may help nourish and protect the skin and also hair.",
+    "Arachis oil, also known as peanut oil, is extracted from peanuts (Arachis hypogaea) through cold pressed methods. Our Arachis oil bulk is a healthy cooking oil rich in monounsaturated fats, vitamin E, and antioxidants, offering benefits like supporting heart health, improving skin, and potentially aiding in managing blood sugar levels. This Oil is clear, pale-yellow liquid and have a huge requirement for pharmaceutical industries, Skin and Hair care, cooking etc, As one of the leading Arachis Oil bulk export in United States, our team ensures that our product is free from pesticides and client safety remains our priority. Arachis oil contains essential nutrients like vitamin E, omega-6 fatty acids, and antioxidants which makes it usable for making injections. Arachis oil's antioxidants and fatty acids may help nourish and protect the skin and also hair.",
    ],
   coa: "/assets/images/products/single-product/arachis-oil/ARACHIS-OIL-BP.pdf",
   msds: "/assets/images/products/single-product/arachis-oil/ARACHIS-OIL-MSDS.pdf",
@@ -18,7 +18,7 @@ export const page: CleanProductPage = {
   enquirySource: "Enquiry from Arachis Oil Page",
   sections: [
     {
-      title: "Arachis Oil Bulk manufacturer in India and Wholesale Supplier United States",
+      title: "Arachis Oil manufacturer in India and Bulk Supplier United States",
       paragraphs: [
         "<b>Process of Extraction</b><br/>Arachis oil, also known as Peanut oil, is extracted from peanuts (Arachis Hypogaea) through the Cold Pressed method. <b>Arachis oil manufacturer</b> as supplied by our company is a pharma grade oil and 100% Natural and Pure. Our oil standards are complied with BP & USP grade standards. Peanut oil is clear, viscous, and yellowish in colour and has a very low solubility in ethanol but miscible with light petroleum. The extracted oil is treated with acid to remove impurities.",
         "<b>Main Fatty acids</b><br/>Oleic acid, linoleic acid, stearic acid, behenic acid, lignoceric acid and Eicosenoic acid.",
@@ -26,10 +26,10 @@ export const page: CleanProductPage = {
       ],
     },
     {
-      title: "Bulk Suppliers and manufacturers of Premium Quality Arachis Oil",
+      title: "Manufacturer of Premium Quality Arachis Oil",
       paragraphs: [
-        "We are <b>Arachis Oil supplier</b> from us and offer Arachis Oil which is 100% Natural & pure carrier oil and supplied to various Pharmaceutical & Cosmetic Industries. We are a leading bulk exporter of Arachis (Peanut) Oil, proudly offering a diverse portfolio of over 200 high-quality products—exclusively available at Hetaksh Essential Oils. With a strong global presence, we currently export to 40+ countries, serving a growing network of over 500 satisfied clients worldwide. As one of the largest cultivators and exporters in the industry, we hold prestigious ISO 9001:2015 and GMP certifications. Recognized as an official Export House by the Government of India, we are committed to delivering excellence across international markets.",
-        "At Hetaksh Essential Oils, we serve leading nutraceutical, pharmaceutical, personal care, fragrance, tobacco, ayurvedic, and FMCG brands in India and globally. We source 100% natural raw materials directly from farmers and follow rigorous quality standards to ensure our products meet IP, BP, EP, USP, and JP specifications. Customization is available to meet your specific quality needs. Visit our website to explore our product range and company profile.",
+        "We are <b>Arachis Oil bulk supplier</b> from United States and offer Arachis Oil which is 100% Natural & pure carrier oil and supplied to various Pharmaceutical & Cosmetic Industries. We are a leading bulk exporter of Arachis (Peanut) Oil, proudly offering a diverse portfolio of over 200 high-quality products—exclusively available at Hetaksh Essential Oils. With a strong global presence, we currently export to 40+ countries, serving a growing network of over 500 satisfied clients worldwide. As one of the largest cultivators and exporters in the industry, we hold prestigious ISO 9001:2015 and GMP certifications. Recognized as an official Export House by the Government of India, we are committed to delivering excellence across international markets.",
+        "At <a href="/">Hetaksh Essential Oils</a>, we serve leading nutraceutical, pharmaceutical, personal care, fragrance, tobacco, ayurvedic, and FMCG brands in India and globally. We source 100% natural raw materials directly from farmers and follow rigorous quality standards to ensure our products meet IP, BP, EP, USP, and JP specifications. Customization is available to meet your specific quality needs. Visit our website to explore our product range and company profile.",
       ],
       lists: [
         {
@@ -70,8 +70,8 @@ export const page: CleanProductPage = {
       ],
     },
   ],
-  seoTitle: "Arachis Oil Wholesale & Bulk Supplier In US",
-  seoDescription: "Hetaksh Essential Oils, a leading Arachis Oil wholesale supplier in the US, offers 100% pure and natural oil in bulk at competitive prices.",
+  seoTitle: "Arachis Oil Manufacturer in India & Bulk Export to US",
+  seoDescription: "Hetaksh Essential Oils manufactures Arachis Oil in India and exports bulk quantities to US wholesalers and global B2B buyers at competitive prices.",
   specs: [
     {
       label: "Botanical Name",
