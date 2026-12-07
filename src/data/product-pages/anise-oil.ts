@@ -12,7 +12,7 @@ export const page: CleanProductPage = {
   specsTitle: "Product Specifications",
   paragraphs: [
     "Anise oil is an essential oil extracted from the seeds of the anise plant, botanically known as Pimpinella anisum. It is obtained through the steam distillation method to retain its natural aroma and beneficial compounds. Our anise oil is a colorless to pale yellow liquid with a sweet, warm fragrance similar to licorice. Although anise originated in Southwest Asia and the Eastern Mediterranean region, we proudly supply premium quality anise oil from India to customers worldwide.",
-    "As a leading <b>Anise oil bulk manufacturer</b> and exporter, we offer 100% pure and natural anise oil at competitive prices. The oil contains valuable natural constituents such as pinene, camphene, safrole, cis-anethole, trans-anethole, linalool, anisaldehyde, and estragole, with anethole being the major active compound. Anethole is known for supporting healthy-looking skin and is widely used in skincare formulations. The sweet and comforting aroma of anise oil makes it an excellent ingredient in perfumes, massage oils, body butters, bath products, topical creams, personal care products, soaps, scented candles, aromatherapy blends, hair care products, diffusers, and luxury cosmetic formulations.",
+    "As a leading <b>Anise oil manufacturer in India</b> and bulk exporter to US, we offer 100% pure and natural anise oil at competitive prices. The oil contains valuable natural constituents such as pinene, camphene, safrole, cis-anethole, trans-anethole, linalool, anisaldehyde, and estragole, with anethole being the major active compound. Anethole is known for supporting healthy-looking skin and is widely used in skincare formulations. The sweet and comforting aroma of anise oil makes it an excellent ingredient in perfumes, massage oils, body butters, bath products, topical creams, personal care products, soaps, scented candles, aromatherapy blends, hair care products, diffusers, and luxury cosmetic formulations.",
   ],
   coa: "/assets/images/products/spice-oil/COA/ANISE OIL COA.pdf",
   msds: "/assets/images/products/spice-oil/MSDS/ANISE OIL MSDS.pdf",
@@ -39,8 +39,8 @@ export const page: CleanProductPage = {
       ],
     },
   ],
-  seoTitle: "Bulk Anise Oil Wholesale & Supplier in US",
-  seoDescription: "Hetaksh Essential Oils manufactures Anise Oil in India, supplying bulk quantities to wholesalers, distributors, and B2B buyers across the United States.",
+  seoTitle: "Anise Oil Manufacturer in India & bulk Expoter to US",
+  seoDescription: "Hetaksh Essential Oils offers pure and natural Anise Oil, manufactured in India and available for bulk export to US buyers.",
   specs: [
     {
       label: "Product Name",
