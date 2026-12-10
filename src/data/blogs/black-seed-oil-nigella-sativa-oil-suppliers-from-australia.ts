@@ -16,11 +16,10 @@ export const post: BlogPost = {
   "publishedDateDisplay": "24th October 2024",
   "tags": [
     "Black Seed Oil Supplier Australia",
-    "cold-pressed",
     "Nigella Sativa Oil Australia",
     "Nigella Sativa Oil bulk Australia",
     "Nigella Sativa Oil bulk supplier Australia",
-    "Nigella Sativa Oil manufacturers Australia",
+    "Black Seed Oil manufacturer",
     "Nigella Sativa Oil suppliers Australia",
     "Nigella Sativa Oil wholesale Australia"
   ]
