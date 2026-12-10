@@ -18,7 +18,7 @@ export const post: BlogPost = {
     "black seed oil bulk",
     "black seed oil distributors",
     "black seed oil suppliers",
-    "black seed oil wholesale"
+    "black seed oil wholesale",
     "black seed oil manufacturer"
   ]
 };
