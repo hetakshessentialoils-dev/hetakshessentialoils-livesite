@@ -17,6 +17,7 @@ export const post: BlogPost = {
   "tags": [
     "black seed oil bulk",
     "black seed oil manufacturers",
-    "black seed oil wholesale"
+    "black seed oil wholesale",
+    "Black Seed Oil Manufacturer in India"
   ]
 };
