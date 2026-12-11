@@ -9,7 +9,7 @@ export const page: CleanProductPage = {
   image: "/assets/images/products/Carrier-Oils/Perilla-Oil.webp",
   imageAlt: "Perilla Seed Oil cold pressed from Perilla frutescens seeds",
   paragraphs: [
-    "Perilla Oil comes from the seeds of the perilla plant, usually Perilla frutescens. The plant belongs to the Lamiaceae family, the same broad plant family that includes mint, basil, and rosemary. The seeds are small, but they contain a useful amount of oil. Perilla Seed Oil is known for having a high proportion of alpha-linolenic acid (ALA), an omega-3 fatty acid. Linoleic acid and oleic acid are also present, along with smaller amounts of other fatty acids. The oil can look pale yellow to yellow and may have a mild, slightly nutty or characteristic seed aroma. It is different from perilla essential oil because the seed oil is a fatty carrier oil, while an essential oil is a concentrated aromatic material. The oil can be obtained through pressing or other suitable extraction methods, and the final characteristics depend on the seed and processing. Perilla oil has attracted interest in food, nutrition, cosmetics, skin-care, and industrial applications. For a perilla oil bulk manufacturer, understanding the fatty-acid profile is particularly important because this is one of the main features that gives perilla seed oil its identity.",
+    "Perilla Oil comes from the seeds of the perilla plant, usually Perilla frutescens. The plant belongs to the Lamiaceae family, the same broad plant family that includes mint, basil, and rosemary. The seeds are small, but they contain a useful amount of oil. Perilla Seed Oil is known for having a high proportion of alpha-linolenic acid (ALA), an omega-3 fatty acid. Linoleic acid and oleic acid are also present, along with smaller amounts of other fatty acids. The oil can look pale yellow to yellow and may have a mild, slightly nutty or characteristic seed aroma. It is different from perilla essential oil because the seed oil is a fatty carrier oil, while an essential oil is a concentrated aromatic material. The oil can be obtained through pressing or other suitable extraction methods, and the final characteristics depend on the seed and processing. Perilla oil has attracted interest in food, nutrition, cosmetics, skin-care, and industrial applications. For a perilla oil bulk manufacturer in India, understanding the fatty-acid profile is particularly important because this is one of the main features that gives perilla seed oil its identity.",
   ],
   specsTitle: "Product Specifications",
   specs: [
@@ -184,8 +184,8 @@ export const page: CleanProductPage = {
     },
   ],
   variants: [],
-  seoTitle: "Perilla Oil Wholesale Supplier & Bulk Manufacturer",
-  seoDescription: "Hetaksh Essential Oils is a reliable Perilla Oil bulk manufacturer and wholesale supplier offering consistent quality and global delivery.",
+  seoTitle: "Perilla Oil Bulk Manufacturer in India",
+  seoDescription: "Perilla Oil Bulk Manufacturer in India, supplying premium-grade perilla oil to cosmetic manufacturers, wholesalers, and distributors at the best price.",
 };
 
 export const faqs: FaqItem[] = [
