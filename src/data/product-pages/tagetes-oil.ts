@@ -53,8 +53,8 @@ export const page: CleanProductPage = {
     },
   ],
   variants: [],
-  seoTitle: "Tagetes Oil Wholesale, Supplier & Bulk Manufacturer",
-  seoDescription: "Hetaksh Essential Oils is a reliable Perilla Oil bulk manufacturer and wholesale supplier offering consistent quality and global delivery.",
+  seoTitle: "Natural Tagetes Oil Bulk Manufacturer in India",
+  seoDescription: "Looking for a Natural Tagetes Oil Bulk Manufacturer in India? Get quality tagetes oil in bulk at the best price for global buyers.",
 };
 
 export const faqs: FaqItem[] = [
