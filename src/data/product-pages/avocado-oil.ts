@@ -5,7 +5,7 @@ export const page: CleanProductPage = {
   category: "carrier-oils",
   categoryName: "Carrier Oils",
   name: "Avocado Oil",
-  heading: "Avocado Oil Manufacturer & Supplier | Bulk Avocado Oil Distributor",
+  heading: "Avocado Oil Manufacturer | Bulk Avocado Oil Supplier",
   image: "/assets/images/products/Carrier-Oils/Avocado-Oil.webp",
   imageAlt: "Avocado Oil",
   paragraphs: [
