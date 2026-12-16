@@ -5,12 +5,12 @@ export const page: CleanProductPage = {
   category: "essential-oils",
   categoryName: "Essential Oils",
   name: "Bois de Rose Oil",
-  heading: "Bois de Rose Oil Distributor & Wholesaler | Bulk Rosewood Oil Supplier",
+  heading: "Bois de Rose Oil Bulk Manufacturer | Bulk Rosewood Oil Supplier",
   image: "/assets/images/products/Essential-Oils/BOIS-DE-ROSE-HYDROSOL.webp",
   imageAlt: "Bois de Rose Oil / Rosewood Oil",
   paragraphs: [
     "Bois de Rose Oil, commonly known as Rosewood Oil, is a premium essential oil extracted from the wood of the Aniba rosaeodora tree using the steam distillation method. Hetaksh Essential Oils supplies 100% pure, authentic and premium grade Bois de Rose Oil to cosmetic, personal care, aromatherapy, and wellness industries worldwide. This essential oil is well known for its sweet, floral, and woody aroma with a naturally high linalool content. Its calming, restorative, and skin-conditioning properties make it a preferred ingredient in skincare and beauty formulations.",
-    "Bois de Rose Oil helps improve the appearance of the skin by supporting a healthy complexion, enhancing skin softness, and promoting smoother-looking skin. It is commonly used in facial creams, lotions, serums, anti-aging products, shampoos, conditioners, body care products, and diffuser blends. Traditionally, the oil has also been used to promote relaxation, improve mental focus, soothe tired muscles, support skin regeneration, and reduce inflammation. We offer premium quality <b>Bois de Rose Oil Wholesale</b> quantities with consistent quality and reliable worldwide supply.",
+    "Bois de Rose Oil helps improve the appearance of the skin by supporting a healthy complexion, enhancing skin softness, and promoting smoother-looking skin. It is commonly used in facial creams, lotions, serums, anti-aging products, shampoos, conditioners, body care products, and diffuser blends. Traditionally, the oil has also been used to promote relaxation, improve mental focus, soothe tired muscles, support skin regeneration, and reduce inflammation. We offer premium quality <b>Bois de Rose Oil Bulk</b> quantities with consistent quality and reliable worldwide supply.",
   ],
   specsTitle: "Product Specifications",
   specs: [
@@ -53,22 +53,22 @@ export const page: CleanProductPage = {
   enquirySource: "Enquiry from Bois de Rose Oil Page",
   variants: [
     {
-      title: "Bois de Rose Hydrosol Manufacturer | Bulk Bois de Rose Supplier",
+      title: "Bois de Rose Hydrosol Manufacturer in India | Bulk Bois de Rose Supplier",
       coa: "/assets/images/products/Hydrosol/COA/BOIS-DE-ROSE HYDROSOL COA.pdf",
       msds: "/assets/images/products/Hydrosol/MSDS/Bois-De-Rose Oil Hydrosol MSDS.pdf",
       paragraphs: [
-        "Bois de Rose Hydrosol is a floral and woody aromatic water obtained during the steam distillation of the wood of the Aniba rosaeodora tree. Native to the Amazon rainforest of Brazil and Peru, the tree is known for its rich natural aroma and high-quality essential oil. Bois de Rose Hydrosol has a sweet, woody, fruity, and floral fragrance that makes it suitable for aromatherapy, room fresheners, personal care products, and natural wellness formulations. It contains naturally occurring compounds such as linalool, linalool oxides, eugenol, and terpineol. The hydrosol typically has a slightly acidic pH ranging from 4.0 to 5.0. It is widely used in soaps, perfumes, facial mists, skincare products, and body care formulations. It is valued for helping refresh the skin, reduce the appearance of wrinkles, pimples, acne, and blackheads, while also providing a calming effect that helps reduce stress. Its pleasant aroma also makes it useful as a natural air freshener and insect-repelling formulation. We supply premium quality <b>Bois de Rose Hydrosol in bulk</b> with reliable worldwide shipping.",
+        "Bois de Rose Hydrosol is a floral and woody aromatic water obtained during the steam distillation of the wood of the Aniba rosaeodora tree. Native to the Amazon rainforest of Brazil and Peru, the tree is known for its rich natural aroma and high-quality essential oil. Bois de Rose Hydrosol has a sweet, woody, fruity, and floral fragrance that makes it suitable for aromatherapy, room fresheners, personal care products, and natural wellness formulations. It contains naturally occurring compounds such as linalool, linalool oxides, eugenol, and terpineol. The hydrosol typically has a slightly acidic pH ranging from 4.0 to 5.0. It is widely used in soaps, perfumes, facial mists, skincare products, and body care formulations. It is valued for helping refresh the skin, reduce the appearance of wrinkles, pimples, acne, and blackheads, while also providing a calming effect that helps reduce stress. Its pleasant aroma also makes it useful as a natural air freshener and insect-repelling formulation. We supply premium quality <b>Bois de rose hydrosol manufacturer in India</b> with reliable worldwide shipping.",
       ],
     },
     {
       title: "Bois de Rose Oil Wholesale Supplier | Quality Assurance, Packaging & Worldwide Export",
       paragraphs: [
-        "Hetaksh Essential Oils is committed to delivering premium quality Bois de Rose Oil and Bois de Rose Hydrosol with consistent purity and quality. Every batch undergoes strict laboratory testing before dispatch to ensure it meets international quality standards. Our products are available in bulk quantities starting from 25 kg and are packed securely in 25 kg to 180 kg HDPE drums for safe transportation. We provide complete documentation, including COA, MSDS, Technical Data Sheet (TDS), Allergen Declaration, and Non-GMO Declaration, along with certifications such as ISO, GMP, FSSAI, Halal, and Kosher. Our experienced logistics team ensures timely worldwide delivery with secure packaging and dependable shipping solutions. Whether you require Bois de Rose Oil for skincare, cosmetics, aromatherapy, perfumery, wellness, or personal care products, we provide competitive <b>Bois de Rose Oil Supplier</b> pricing, consistent product quality, and dedicated customer support for businesses across the globe.",
+        `<a href="/">Hetaksh Essential Oils</a> is committed to delivering premium quality Bois de Rose Oil and Bois de Rose Hydrosol with consistent purity and quality. Every batch undergoes strict laboratory testing before dispatch to ensure it meets international quality standards. Our products are available in bulk quantities starting from 25 kg and are packed securely in 25 kg to 180 kg HDPE drums for safe transportation. We provide complete documentation, including COA, MSDS, Technical Data Sheet (TDS), Allergen Declaration, and Non-GMO Declaration, along with certifications such as ISO, GMP, FSSAI, Halal, and Kosher. Our experienced logistics team ensures timely worldwide delivery with secure packaging and dependable shipping solutions. Whether you require Bois de Rose Oil for skincare, cosmetics, aromatherapy, perfumery, wellness, or personal care products, we provide competitive pricing, consistent product quality, and dedicated customer support for businesses across the globe.`,
       ],
     },
   ],
-  seoTitle: "Pure Bois-De-Rose Oil Bulk Manufacturer & Wholesale Supplier",
-  seoDescription: "Find premium Bois-De-Rose Oil Bulk Manufacturer for wholesale supplier requirements. Widely used in fragrance, skincare, and personal care products.",
+  seoTitle: "Natural Bois De-Rose Oil Manufacturer in India",
+  seoDescription: "Hetaksh Essential Oils is a Bois De Rose Oil Manufacturer in India, offering premium-quality oil for bulk export to Brazil at competitive wholesale prices.",
 };
 
 export const faqs: FaqItem[] = [
