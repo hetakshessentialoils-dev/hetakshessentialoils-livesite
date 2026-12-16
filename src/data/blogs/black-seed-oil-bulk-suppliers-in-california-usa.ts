@@ -27,8 +27,8 @@ export const post: BlogPost = {
     "saw palmetto oil bulk",
     "tea tree oil bulk",
     "thyme oil bulk",
-    "thyme oil suppliers"
-    "Black seed oil manufacturer"
+    "thyme oil suppliers",
+    "Black seed oil manufacturer",
     "black seed oil manufacturer in india"
   ]
 };
