@@ -5,7 +5,7 @@ export const page: CleanProductPage = {
   category: "spice-oils",
   categoryName: "Spice Oils",
   name: "Black Pepper Oil",
-  heading: "Black Pepper Oil Manufacturer & Exporter | Bulk Black Pepper Essential Oil Supplier",
+  heading: "Black Pepper Oil Manufacturer & Exporter | Black Pepper Essential Oil Supplier",
   image: "/assets/images/products/spice-oil/BLACK PEPPER OIL.webp",
   imageAlt: "Black Pepper Essential Oil",
   paragraphs: [
