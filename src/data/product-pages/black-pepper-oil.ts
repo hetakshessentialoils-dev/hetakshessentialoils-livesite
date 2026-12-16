@@ -85,7 +85,7 @@ export const page: CleanProductPage = {
       coa: "/assets/images/products/Hydrosol/COA/BLACK PEPPER HYDROSOL COA.pdf",
       msds: "/assets/images/products/Hydrosol/MSDS/Black Pepper Oil Hydrosol MSDS.pdf",
       paragraphs: [
-        "Black Pepper Hydrosol, also known as Black Pepper Water or Black Pepper Arak, is an aromatic floral water produced during the steam distillation of black peppercorns. Hetaksh Essential Oils offers premium quality Black Pepper Hydrosol for cosmetic, wellness, and personal care industries. It is naturally antibacterial and helps fight infection-causing microorganisms while offering a refreshing and purifying experience. Black Pepper Hydrosol is commonly used as a facial toner or facial mist for oily and acne-prone skin, helping reduce skin impurities and refresh the complexion. It is also used as a scalp mist to relieve itchy scalp and refresh the hair. In aromatherapy, it is added to diffusers to promote mental clarity, focus, relaxation, and a feeling of purification for the mind and body. It is also applied as a compress or body spray to soothe tired muscles and is widely used in creams, lotions, shampoos, soaps, and other personal care formulations. Our Black Pepper Hydrosol is manufactured under strict quality standards and supplied in bulk worldwide.",
+        "Black Pepper Hydrosol, also known as Black Pepper Water or Black Pepper Arak, is an aromatic floral water produced during the steam distillation of black peppercorns. <a href="/">Hetaksh Essential Oils</a> offers premium quality Black Pepper Hydrosol for cosmetic, wellness, and personal care industries. It is naturally antibacterial and helps fight infection-causing microorganisms while offering a refreshing and purifying experience. Black Pepper Hydrosol is commonly used as a facial toner or facial mist for oily and acne-prone skin, helping reduce skin impurities and refresh the complexion. It is also used as a scalp mist to relieve itchy scalp and refresh the hair. In aromatherapy, it is added to diffusers to promote mental clarity, focus, relaxation, and a feeling of purification for the mind and body. It is also applied as a compress or body spray to soothe tired muscles and is widely used in creams, lotions, shampoos, soaps, and other personal care formulations. Our Black Pepper Hydrosol is manufactured under strict quality standards and supplied in bulk worldwide.",
       ],
       lists: [
         {
@@ -113,8 +113,8 @@ export const page: CleanProductPage = {
       ],
     },
   ],
-  seoTitle: "Black Pepper Oil Wholesale & Bulk Suppliers in United States",
-  seoDescription: "Hetaksh Essential Oils is a leading Black Pepper Oil manufacturer in India, exporting bulk quantities to wholesalers, importers and B2B buyers in the US.",
+  seoTitle: "Black Pepper Oil Manufacturer in India & Bulk Export to US",
+  seoDescription: "Hetaksh Essential Oils is a Black Pepper Oil Manufacturer in India, supplying premium-quality Black Pepper Oil in bulk to US buyers at competitive prices.",
 };
 
 export const faqs: FaqItem[] = [
