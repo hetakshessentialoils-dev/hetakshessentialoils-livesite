@@ -5,7 +5,7 @@ export const page: CleanProductPage = {
   category: "carrier-oils",
   categoryName: "Carrier Oils",
   name: "Borage Oil",
-  heading: "Borage Oil Supplier and Bulk Manufacturer | Bulk Borage Seed Oil Distributor",
+  heading: "Borage Oil Manufacturer | Bulk Borage Seed Oil Distributor",
   image: "/assets/images/products/Carrier-Oils/Borage-Oil.webp",
   imageAlt: "Borage Seed Oil",
   paragraphs: [
@@ -95,9 +95,9 @@ export const page: CleanProductPage = {
       ],
     },
     {
-      title: "Borage Oil Wholesale Supplier | Quality Assurance & Worldwide Export",
+      title: "Borage Oil Manufacturer in India | Quality Assurance & Worldwide Export",
       paragraphs: [
-        "Hetaksh Essential Oils provides premium quality Borage Oil that is free from artificial colours, preservatives, and harmful additives. Every batch is manufactured under strict quality control and laboratory testing to ensure purity, consistency, and international standards. We offer bulk quantities starting from 25 kg with secure packaging in 25 kg to 180 kg HDPE drums for safe domestic and international transportation. Our products are supplied with complete documentation, including COA, MSDS, Technical Data Sheet (TDS), Allergen Declaration, and Non-GMO Declaration, along with certifications such as ISO, GMP, FSSAI, Halal, and Kosher. We serve cosmetic, pharmaceutical, nutraceutical, wellness, and personal care manufacturers across the globe with reliable logistics, competitive <b>Borage Oil wholesale</b> pricing, and timely deliveries. Our dedicated team ensures consistent product quality and dependable support for every bulk order.",
+        `<a href="/">Hetaksh Essential Oils</a> provides premium quality Borage Oil that is free from artificial colours, preservatives, and harmful additives. Every batch is India manufactured under strict quality control and laboratory testing to ensure purity, consistency, and international standards. We offer bulk quantities starting from 25 kg with secure packaging in 25 kg to 180 kg HDPE drums for safe domestic and international transportation. Our products are supplied with complete documentation, including COA, MSDS, Technical Data Sheet (TDS), Allergen Declaration, and Non-GMO Declaration, along with certifications such as ISO, GMP, FSSAI, Halal, and Kosher. We serve cosmetic, pharmaceutical, nutraceutical, wellness, and personal care manufacturers across the globe with reliable logistics, competitive pricing, and timely deliveries. Our dedicated team ensures consistent product quality and dependable support for every bulk order.`,
       ],
       lists: [
         {
@@ -120,8 +120,8 @@ export const page: CleanProductPage = {
     },
   ],
   variants: [],
-  seoTitle: "Borage Oil Manufacturer | Natural Bulk & Wholesale Supplier",
-  seoDescription: "Hetaksh Essential Oils offers Borage Oil Wholesale Supplier for personal care manufacturer looking for quality bulk supply.",
+  seoTitle: "Borage Oil Manufacturer in India & Bulk Supplier in US",
+  seoDescription: "Hetaksh Essential Oils manufacturer Borage Oil in India, offering bulk supply to US importers, wholesalers and B2B buyers at competitive wholesale prices.",
 };
 
 export const faqs: FaqItem[] = [
