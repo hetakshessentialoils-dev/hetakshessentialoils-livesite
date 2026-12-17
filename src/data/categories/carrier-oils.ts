@@ -6,7 +6,7 @@ export const category: Category = {
   slug: "carrier-oils",
   description: "Our diverse range of natural carrier oils caters to cosmetic manufacturers, skincare brands, personal care companies and wholesale buyers. The collection includes vegetable, seed and botanical oils suitable for blending, formulations and industrial applications. We provide bulk supply solutions with product-specific specifications, quality documentation and commercial packaging options.",
   seoTitle: "Carrier Oil Manufacturer in India & Bulk Export to US",
-  seoDescription: "Hetaksh Essential Oils manufacturer premium Carrier Oils in India, offering reliable bulk exports to US importers, wholesalers and B2B buyers at competitive prices.",
+  seoDescription: "Hetaksh Essential Oils is a Carrier Oil Manufacturer in India, offering bulk exports to US B2B buyers at competitive wholesale prices.",
   seoKeywords: "carrier oils, wholesale carrier oils, carrier oils bulk, carrier oils supplier, carrier oils manufacturer, carrier oils distributors",
   faqs: [],
   sortOrder: 2,
