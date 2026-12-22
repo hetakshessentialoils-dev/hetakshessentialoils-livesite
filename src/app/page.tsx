@@ -19,7 +19,7 @@ export const metadata = buildMetadata({
   title: "Essential Oil Wholesale & Manufacturer in India",
   description:
     "Hetaksh Essential Oils is a leading India-based manufacturer and US B2B supplier of 100% pure & natural essential oils at competitive wholesale prices.",
-  keywords: "essential oils wholesale, bulk essential oils, carrier oils supplier, hetaksh essential oils",
+  keywords: "essential oils wholesale, bulk essential oils, carrier oils, carrier oil manufacturer, black seed oil manufacturer, spice oil manufacturer, hydrosol oils manufacturer",
   path: "/",
 });
 
