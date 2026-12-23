@@ -86,8 +86,7 @@ export const landing: ProductLanding = {
       "Softgel & Capsule Manufacturing",
       "Skincare & Haircare Products",
       "Suitable for Bulk Industrial Applications",
-      "Latex Declaration",
-      "KOSHER Certificate",
+
     ],
   },
   wholesale: {
