@@ -316,89 +316,89 @@ export const htmlPage: ProductPageHtml = {
                                 <div class="product-content-left product-left wow slideInRight animated"
                                 data-wow-delay="120ms">
                                   <h2 class="section-title__title">
-                                    Documents Available
+                                    Product Specifications
                                   </h2>
                                   <div class="row mt-3">
                                     <div class="col-xl-6 col-lg-6 col-md-6 ">
                                       <ul class="project-details__points-list doc list-unstyled">
                                         <li>
-                                          <i class="fa fa-check-circle" aria-hidden="true"></i> GMP Certificate
+                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Botanical Name: Argania spinosa
                                         </li>
                                         <li>
-                                          <i class="fa fa-check-circle" aria-hidden="true"></i> ISO 9001:2015 Certificate
+                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Plant Family: Sapotaceae
                                         </li>
                                         <li>
-                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Method of Analysis Certificate
+                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Extraction Method: Cold Pressed
                                         </li>
                                         <li>
-                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Technical Data Sheet/Specification
+                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Colour: Pale Yellow to Golden Yellow
                                         </li>
                                         <li>
-                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Process Flow Chart
+                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Purity: 100% Pure & Natural
                                         </li>
                                         <li>
-                                          <i class="fa fa-check-circle" aria-hidden="true"></i> TSE/BSE Free certificate
+                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Solubility: Insoluble in Water
                                         </li>
                                         <li>
-                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Residual Solvent
+                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Naturally Rich in Vitamin E
                                         </li>
                                         <li>
-                                          <i class="fa fa-check-circle" aria-hidden="true"></i> OVI Certificate
+                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Rich in Oleic & Linoleic Acids
                                         </li>
                                         <li>
-                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Non-GMO Declaration
+                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Excellent Emollient Properties
                                         </li>
                                         <li>
-                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Nitrosamine-Free Declaration
+                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Hair & Scalp Care Products
                                         </li>
                                         <li>
-                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Elemental Impurities Declaration
+                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Massage & Aromatherapy Blends
                                         </li>
                                         <li>
-                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Stability Studies/Shelf-Life Studies accelerated and Long term
+                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Soap & Personal Care Products
                                         </li>
                                       </ul>
                                     </div>
                                     <div class="col-xl-6 col-lg-6 col-md-6 ">
                                       <ul class="project-details__points-list doc list-unstyled">
                                         <li>
-                                          <i class="fa fa-check-circle" aria-hidden="true"></i> MSDS
+                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Common Name: Moroccan Argan Oil
                                         </li>
                                         <li>
-                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Aflatoxin Free Declaration
+                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Plant Part Used: Kernels
                                         </li>
                                         <li>
-                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Gluten Free Declaration
+                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Appearance: Oily Liquid
                                         </li>
                                         <li>
-                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Vegan Declaration
+                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Odour: Mild, Characteristic
                                         </li>
                                         <li>
-                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Melamine Declaration
+                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Oil Type: Carrier Oil
                                         </li>
                                         <li>
-                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Food Grade Declaration
+                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Shelf Life: 24 Months
                                         </li>
                                         <li>
-                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Pesticide Free Declaration
+                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Contains Essential Fatty Acids
                                         </li>
                                         <li>
-                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Technical Package equivalent to DMF
+                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Naturally Occurring Antioxidants
                                         </li>
                                         <li>
-                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Pyrrolizidine Alkaloids Free Declaration
+                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Skin & Body Care Formulations
                                         </li>
                                         <li>
-                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Dioxin Free Certificate
+                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Anti-Ageing Cosmetic Formulations
                                         </li>
                                         <li>
-                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Genotoxic free declaration
+                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Creams, Lotions & Serums
                                         </li>
                                         <li>
-                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Halal Declaration
+                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Suitable for Bulk B2B Applications
                                         </li>
                                         <li>
-                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Latex Declaration
+                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Origin: India
                                         </li>
                                       </ul>
                                     </div>
