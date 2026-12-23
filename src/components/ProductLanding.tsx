@@ -209,7 +209,7 @@ export function ProductLanding({ data }: { data: ProductLandingData }) {
               </div>
               <div className="col-xl-7 col-lg-6 col-md-6">
                 <div className="product-content-left product-left wow slideInRight animated">
-                  <DocumentsHeading className="section-title__title">Documents Available</DocumentsHeading>
+                  <DocumentsHeading className="section-title__title">Product Specifications</DocumentsHeading>
                   <div className="row mt-3">
                     <div className="col-xl-6 col-lg-6 col-md-6">
                       <ul className="project-details__points-list doc list-unstyled">
