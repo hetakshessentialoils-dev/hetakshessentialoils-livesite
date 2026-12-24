@@ -398,7 +398,7 @@ export const htmlPage: ProductPageHtml = {
                                           <i class="fa fa-check-circle" aria-hidden="true"></i> Suitable for Bulk B2B Applications
                                         </li>
                                         <li>
-                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Origin: India
+                                          <i class="fa fa-check-circle" aria-hidden="true"></i> Origin: Morocco
                                         </li>
                                       </ul>
                                     </div>
