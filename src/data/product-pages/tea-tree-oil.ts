@@ -315,7 +315,7 @@ export const htmlPage: ProductPageHtml = {
                     <i class="fa fa-check-circle" aria-hidden="true"></i> Aromatherapy & Wellness Products
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Origin: India
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Origin: Australia
                   </li>
                 </ul>
               </div>
