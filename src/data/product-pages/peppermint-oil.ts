@@ -367,22 +367,22 @@ export const htmlPage: ProductPageHtml = {
                   The primary active constituents of our bulk Peppermint Oil include L-Menthol (35%–55%) and Menthone (14%–32%), alongside Menthyl Acetate, 1,8-Cineole, Limonene, and Menthofuran. Every batch is GC-MS tested to guarantee exact compositional accuracy for industrial formulations.
                  </p>
                 <h5 class="mb-2">
-                  Product Specifications
+                  Peppermint Oil Composition
                 </h5>
                 <div class="row">
                   <div class="col-md-6">
                     <ul class="project-details__points-list doc list-unstyled">
                       <li>
-                        <i class="fa fa-check-circle" aria-hidden="true"></i> Product Name -  Peppermint Oil
+                        <i class="fa fa-check-circle" aria-hidden="true"></i> L-Menthol (35%–55%) – Provides a cooling sensation.
                       </li>
                       <li>
-                        <i class="fa fa-check-circle" aria-hidden="true"></i> Botanical Name -  Mentha × piperita
+                        <i class="fa fa-check-circle" aria-hidden="true"></i> Menthone (14%–32%) – Adds a fresh minty aroma.
                       </li>
                       <li>
-                        <i class="fa fa-check-circle" aria-hidden="true"></i> Family - Lamiaceae
+                        <i class="fa fa-check-circle" aria-hidden="true"></i> Menthyl Acetate – Contributes a sweet fragrance.
                       </li>
                       <li>
-                        <i class="fa fa-check-circle" aria-hidden="true"></i> Common Names -  Peppermint Oil, Mint Oil
+                        <i class="fa fa-check-circle" aria-hidden="true"></i> 1,8-Cineole – Adds a fresh aromatic note.
                       </li>
                       
                     </ul>
@@ -390,16 +390,16 @@ export const htmlPage: ProductPageHtml = {
                   <div class="col-md-6">
                     <ul class="project-details__points-list doc list-unstyled">
                       <li>
-                        <i class="fa fa-check-circle" aria-hidden="true"></i> Extraction Method - Steam distillation
+                        <i class="fa fa-check-circle" aria-hidden="true"></i> Limonene – Provides a citrus-like scent.
                       </li>
                       <li>
-                        <i class="fa fa-check-circle" aria-hidden="true"></i> Appearance - Clear, mobile liquid
+                        <i class="fa fa-check-circle" aria-hidden="true"></i> Menthofuran – A natural oil constituent.
                       </li>
                       <li>
-                        <i class="fa fa-check-circle" aria-hidden="true"></i> Colour - Colourless to pale yellow
+                        <i class="fa fa-check-circle" aria-hidden="true"></i> Aromatic Profile – Fresh, cool and minty.
                       </li>
                       <li>
-                        <i class="fa fa-check-circle" aria-hidden="true"></i> Odour - Strong, fresh, cool and minty
+                        <i class="fa fa-check-circle" aria-hidden="true"></i> GC-MS Testing – Ensures composition and batch consistency.
                       </li>
                      
                     </ul>
