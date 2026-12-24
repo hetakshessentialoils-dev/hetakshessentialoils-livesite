@@ -636,7 +636,7 @@ export const htmlPage: ProductPageHtml = {
                 <div class="col-xl-6 col-lg-6 col-md-6 ">
                   <ul class="project-details__points-list doc list-unstyled">
                     <li>
-                      <i class="fa fa-check-circle" aria-hidden="true"></i> Common Name: Peppermint Oil
+                      <i class="fa fa-check-circle" aria-hidden="true"></i> Common Name: Peppermint Oil, Mint Oil
                     </li>
                     <li>
                       <i class="fa fa-check-circle" aria-hidden="true"></i> Plant Part Used: Leaves & Flowering Tops
