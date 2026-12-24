@@ -312,96 +312,94 @@ export const htmlPage: ProductPageHtml = {
         <div class="col-xl-7 col-lg-6 col-md-6">
           <div class="product-content-left product-left wow slideInRight animated" data-wow-delay="120ms">
             <h2 class="section-title__title">
-              Documents Available
+              Product Specifications
             </h2>
             <div class="row mt-3">
               <div class="col-xl-6 col-lg-6 col-md-6 ">
                 <ul class="project-details__points-list doc list-unstyled">
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> GMP Certificate
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Botanical Name: Sesamum indicum
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> ISO 9001:2015 Certificate
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Plant Family: Pedaliaceae
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Method of Analysis Certificate
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Extraction Method: Mechanical Pressing
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Technical Data Sheet/Specification
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Colour: Pale Yellow to Golden Yellow
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Process Flow Chart
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Purity: 100% Pure & Natural
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> TSE/BSE Free certificate
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Solubility: Insoluble in Water
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Residual Solvent
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Pharmacopoeial Grades: BP, USP & Ph. Eur.
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> OVI Certificate
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Commercial Grades: Food & Cosmetic
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Non-GMO Declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Naturally Rich in Sesamin & Sesamolin
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Nitrosamine-Free Declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Pharmaceutical Formulations
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Elemental Impurities Declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Nutraceutical & Dietary Supplements
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Stability Studies / Shelf-Life Studies — Accelerated and Long-Term
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Skincare, Haircare & Massage Products
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> HACCP Certificate
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Origin: India
                   </li>
                 </ul>
               </div>
               <div class="col-xl-6 col-lg-6 col-md-6 ">
                 <ul class="project-details__points-list doc list-unstyled">
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> MSDS
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Common Name: Sesame Oil / Gingelly Oil
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Aflatoxin-Free Declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Plant Part Used: Seeds
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Gluten Free Declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Appearance: Clear Oily Liquid
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Vegan Declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Odour: Mild & Characteristic
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Melamine Declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Oil Type: Carrier Oil
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Food Grade Declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Shelf Life: 24 Months
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Pesticide Free Declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Speciality Grade: Injection Grade
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Technical Package equivalent to DMF
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Product Variants: Cold Pressed & Refined
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Pyrrolizidine Alkaloids Free Declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Contains Oleic & Linoleic Acids
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Dioxin Free Certificate
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Oil-Based Injectable Formulations
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Genotoxic free declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Ayurvedic & Herbal Formulations
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Halal Declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Food & Personal Care Applications
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Latex Declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Origin: India
                   </li>
-                  <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> KOSHER Certificate
-                  </li>
+                  
                 </ul>
               </div>
             </div>
