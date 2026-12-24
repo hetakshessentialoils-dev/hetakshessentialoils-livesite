@@ -396,9 +396,7 @@ export const htmlPage: ProductPageHtml = {
                   <li>
                     <i class="fa fa-check-circle" aria-hidden="true"></i> Food & Personal Care Applications
                   </li>
-                  <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Origin: India
-                  </li>
+                  
                   
                 </ul>
               </div>
