@@ -287,96 +287,91 @@ export const htmlPage: ProductPageHtml = {
         <div class="col-xl-7 col-lg-6 col-md-6">
           <div class="product-content-left product-left wow slideInRight animated" data-wow-delay="120ms">
             <h2 class="section-title__title">
-              Documents Available
+              Product Specifications
             </h2>
             <div class="row mt-3">
               <div class="col-xl-6 col-lg-6 col-md-6 ">
                 <ul class="project-details__points-list doc list-unstyled">
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> GMP Certificate
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Botanical Name: Ricinus communis
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> ISO 9001:2015 Certificate
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Plant Family: Euphorbiaceae
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Method of Analysis Certificate
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Extraction Method: Mechanical Pressing
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Technical Data Sheet/Specification
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Colour: Colourless to Pale Yellow
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Process Flow Chart
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Purity: Pure & Natural
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> TSE/BSE Free certificate
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Solubility: Insoluble in Water
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Residual Solvent
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Pharmacopoeial Grades: BP, USP, IP & Ph. Eur.
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> OVI Certificate
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Product Variants: Cold Pressed & Refined
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Non-GMO Declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Excellent Emollient & Lubricating Properties
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Nitrosamine-Free Declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Pharmaceutical & Medicinal Formulations
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Elemental Impurities Declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Skincare & Moisturising Formulations
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Stability Studies / Shelf-Life Studies — Accelerated and Long-Term
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Soap & Personal Care Manufacturing
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> HACCP Certificate
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Origin: India
                   </li>
                 </ul>
               </div>
               <div class="col-xl-6 col-lg-6 col-md-6 ">
                 <ul class="project-details__points-list doc list-unstyled">
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> MSDS
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Common Name: Castor Oil
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Aflatoxin-Free Declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Plant Part Used: Seeds
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Gluten Free Declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Appearance: Clear, Viscous Oily Liquid
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Vegan Declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Odour: Mild & Characteristic
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Melamine Declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Oil Type: Carrier Oil
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Food Grade Declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Shelf Life: 24 Months
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Pesticide Free Declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Commercial Grades: Pharmaceutical, Cosmetic & Industrial
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Technical Package equivalent to DMF
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Naturally Rich in Ricinoleic Acid
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Pyrrolizidine Alkaloids Free Declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Naturally High Viscosity
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Dioxin Free Certificate
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Haircare & Scalp Care Products
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Genotoxic free declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Lipsticks, Lip Balms & Cosmetics
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Halal Declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Industrial Lubricants & Specialty Chemicals
                   </li>
-                  <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Latex Declaration
-                  </li>
-                  <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> KOSHER Certificate
-                  </li>
+                  
                 </ul>
               </div>
             </div>
