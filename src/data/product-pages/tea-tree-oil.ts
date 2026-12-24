@@ -273,96 +273,91 @@ export const htmlPage: ProductPageHtml = {
         <div class="col-xl-7 col-lg-6 col-md-6">
           <div class="product-content-left product-left wow slideInRight animated" data-wow-delay="120ms">
             <h2 class="section-title__title">
-              Documents Available
+              Product Specifications
             </h2>
             <div class="row mt-3">
               <div class="col-xl-6 col-lg-6 col-md-6 ">
                 <ul class="project-details__points-list doc list-unstyled">
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> GMP Certificate
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Botanical Name: Melaleuca alternifolia
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> ISO 9001:2015 Certificate
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Plant Family: Myrtaceae
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Method of Analysis Certificate
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Extraction Method: Steam Distillation
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Technical Data Sheet/Specification
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Colour: Colourless to Pale Yellow
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Process Flow Chart
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Purity: Pure & Natural
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> TSE/BSE Free certificate
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Solubility: Insoluble in Water
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Residual Solvent
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Pharmacopoeial Grades: BP & Ph. Eur.
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> OVI Certificate
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Naturally Rich in Terpinen-4-ol
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Non-GMO Declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Natural Antimicrobial Properties
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Nitrosamine-Free Declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Pharmaceutical & Topical Formulations
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Elemental Impurities Declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Haircare & Anti-Dandruff Formulations
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Stability Studies / Shelf-Life Studies — Accelerated and Long-Term
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Aromatherapy & Wellness Products
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> HACCP Certificate
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Origin: India
                   </li>
                 </ul>
               </div>
               <div class="col-xl-6 col-lg-6 col-md-6 ">
                 <ul class="project-details__points-list doc list-unstyled">
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> MSDS
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Common Name: Tea Tree Oil
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Aflatoxin-Free Declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Plant Part Used: Leaves & Terminal Branchlets
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Gluten Free Declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Appearance: Clear Mobile Liquid
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Vegan Declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Odour: Fresh, Herbal & Camphoraceous
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Melamine Declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Oil Type: Essential Oil
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Food Grade Declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Shelf Life: 24 Months
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Pesticide Free Declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Commercial Grades: Pharmaceutical & Cosmetic
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Technical Package equivalent to DMF
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Contains Naturally Occurring Terpenes
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Pyrrolizidine Alkaloids Free Declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Cleansing & Purifying Properties
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Dioxin Free Certificate
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Acne Care & Skincare Products
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Genotoxic free declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Oral Care & Hygiene Products
                   </li>
                   <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Halal Declaration
+                    <i class="fa fa-check-circle" aria-hidden="true"></i> Cosmetic & Personal Care Formulations
                   </li>
-                  <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> Latex Declaration
-                  </li>
-                  <li>
-                    <i class="fa fa-check-circle" aria-hidden="true"></i> KOSHER Certificate
-                  </li>
+                  
                 </ul>
               </div>
             </div>
