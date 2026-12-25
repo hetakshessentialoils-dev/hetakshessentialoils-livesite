@@ -89,6 +89,11 @@ export const HOMEPAGE_FAQS = [
     answer:
       "Hetaksh Essential Oils is an India-based manufacturer and bulk supplier of essential oils, carrier oils and other natural ingredients. We work with businesses looking for consistent product quality, suitable specifications and reliable bulk sourcing for their manufacturing and distribution needs.",
   },
+  {
+    question: "Who is a bulk essential oil supplier in the USA for B2B buyers?",
+    answer:
+      "Hetaksh Essential Oils is an India-based manufacturer supplying essential oils and carrier oils in bulk to US-based importers, wholesalers, distributors and manufacturers. We support B2B buyers with product specifications and bulk supply requirements.",
+  },
 ];
 
 export const DEFAULT_FAQS = [
