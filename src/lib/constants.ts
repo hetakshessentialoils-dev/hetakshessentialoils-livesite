@@ -60,29 +60,29 @@ export const INDUSTRIES = [
 
 export const HOMEPAGE_FAQS = [
   {
-    question: "Are you a bulk manufacturer and wholesale supplier of essential oils?",
+    question: "Where can I buy essential oils and carrier oils in bulk directly from a manufacturer?",
     answer:
-      "Yes, we are a leading bulk manufacturer and wholesale supplier of essential oils. We supply many industries such as cosmetics, personal care, aromatherapy, pharmaceuticals, food & beverages, and nutraceuticals.",
+      "Hetaksh Essential Oils is a bulk manufacturer and wholesale supplier of essential oils, carrier oils, spice oils and specialty ingredients in India. We supply directly to manufacturers, importers, distributors and wholesalers worldwide at competitive bulk prices.",
   },
   {
-    question: "Which countries do you supply your products in bulk?",
+    question: "What is the minimum order quantity for buying essential oils and carrier oils in bulk?",
     answer:
-      "We bulk supply essential oils, carrier oils, spice oils, and specialty ingredients to more than 40 countries, including the USA, Canada, Australia, and countries in the Middle East.",
+      "Our minimum order quantity (MOQ) is 25 kg. We cater to commercial and industrial buyers requiring quantities of 25 kg, 100 kg, 500 kg, 1,000 kg and above.",
   },
   {
-    question: "What packaging options do you provide as a bulk supplier?",
+    question: "How can I get wholesale prices for essential oils and carrier oils?",
     answer:
-      "We are bulk wholesalers and provide our products in 25 kg and 180 kg HDPE drums.",
+      "You can request a bulk quotation by sharing your required product, quantity, grade and delivery destination. We offer competitive wholesale prices based on order volume and product specifications.",
   },
   {
-    question: "Do you offer export documentation for bulk exports?",
+    question: "Can I get samples of essential oils and carrier oils before placing a bulk order?",
     answer:
-      "Yes, we support with all the necessary documentation required for bulk exports.",
+      "Yes, we provide samples for quality evaluation, laboratory testing and product development before placing commercial bulk orders, subject to availability and applicable shipping terms.",
   },
   {
-    question: "As a bulk manufacturer, how do you maintain your quality?",
+    question: "Do you supply pharmaceutical-grade, cosmetic-grade and food-grade oils in bulk?",
     answer:
-      "We are a bulk manufacturer, and we maintain our quality through thorough inspections, rigorous quality checks, and proper standardization practices.",
+      "Yes, we supply oils for pharmaceutical, cosmetic, food, nutraceutical and personal care applications. Applicable products are available in BP, USP, EP and IP grades, supported by relevant quality and technical documentation.",
   },
 ];
 
