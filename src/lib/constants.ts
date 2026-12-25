@@ -84,6 +84,11 @@ export const HOMEPAGE_FAQS = [
     answer:
       "Yes, we supply oils for pharmaceutical, cosmetic, food, nutraceutical and personal care applications. Applicable products are available in BP, USP, EP and IP grades, supported by relevant quality and technical documentation.",
   },
+  {
+    question: "Who is a reliable essential oil manufacturer in India for bulk supply?",
+    answer:
+      "Hetaksh Essential Oils is an India-based manufacturer and bulk supplier of essential oils, carrier oils and other natural ingredients. We work with businesses looking for consistent product quality, suitable specifications and reliable bulk sourcing for their manufacturing and distribution needs.",
+  },
 ];
 
 export const DEFAULT_FAQS = [
