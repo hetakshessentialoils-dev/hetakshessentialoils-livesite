@@ -3,8 +3,8 @@ import type { FaqItem, ProductPageHtml } from "@/lib/types";
 export const htmlPage: ProductPageHtml = {
   slug: "tea-tree-oil",
   title: "Tea Tree Oil Manufacturer in India",
-  seoTitle: "Tea Tree Oil Manufacturer in India & US Bulk Supplier",
-  seoDescription: "Hetaksh Essential Oils is a Tea Tree Oil Manufacturer in India and Bulk Supplier in the US, offering premium-quality oil at competitive wholesale prices.",
+  seoTitle: "Tea Tree Oil Manufacturer in India & Bulk Export to US",
+  seoDescription: "Hetaksh Essential Oils is a Tea Tree Oil Manufacturer in India and Bulk Export in the US, offering premium-quality oil at competitive wholesale prices.",
   category: "essential-oils",
   categoryName: "Essential Oils",
   html: `
