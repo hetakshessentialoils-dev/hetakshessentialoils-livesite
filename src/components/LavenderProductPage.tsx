@@ -144,19 +144,6 @@ export function LavenderProductPage({ data }: { data: CleanProductPage }) {
                 </dl>
                 <Documents coa={data.coa} msds={data.msds} />
               </aside>
-              <div className={styles.actions}>
-                <a className={styles.primary} href="#enquire">
-                  Request a quote <span aria-hidden="true">↗︎</span>
-                </a>
-                <a className={styles.secondary} href="#process">
-                  Explore the process <span aria-hidden="true">↓</span>
-                </a>
-              </div>
-              <div className={styles.tags}>
-                <span>Floral & herbal</span>
-                <span>Steam distilled</span>
-                <span>Industry applications</span>
-              </div>
             </div>
             <div className={styles.visual}>
               <span className={styles.visualLabel}>LAVANDULA ANGUSTIFOLIA</span>
@@ -168,44 +155,10 @@ export function LavenderProductPage({ data }: { data: CleanProductPage }) {
                 priority
                 className={styles.productImage}
               />
-              <div className={styles.imageCaption}>
-                <span>THE AROMATIC PROFILE</span>
-                <strong>Soft floral. Fresh herbal.</strong>
-                <small>For your next formulation.</small>
-              </div>
             </div>
           </div>
-          <dl className={styles.factStrip}>
-            {[
-              data.specs?.[0],
-              data.specs?.[2],
-              data.specs?.[3],
-              data.specs?.[5],
-            ].map(
-              (spec) =>
-                spec && (
-                  <div key={spec.label}>
-                    <dt>{spec.label}</dt>
-                    <dd>{spec.value}</dd>
-                  </div>
-                ),
-            )}
-          </dl>
         </div>
       </section>
-
-      <nav className={styles.jumpNav} aria-label="Lavender page sections">
-        <div className={styles.container}>
-          <a href="#overview">Overview</a>
-          <a href="#process">The process</a>
-          <a href="#industries">Industry uses</a>
-          <a href="#buying-guide">Buying guide</a>
-          <a href="#lavender-faq">FAQs</a>
-          <a href="#enquire">
-            Enquire <span aria-hidden="true">↗︎</span>
-          </a>
-        </div>
-      </nav>
 
       <div className={styles.container}>
         <section id="overview" className={styles.overview}>
