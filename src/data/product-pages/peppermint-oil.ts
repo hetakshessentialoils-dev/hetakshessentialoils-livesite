@@ -684,7 +684,7 @@ export const htmlPage: ProductPageHtml = {
       <div class="row mt-3">
         <div class="col-md-12">
           <p>
-            If you’re looking to buy <strong class="cyb">Peppermint Oil in bulk or Mint oil in bulk</strong> for commercial use, there are several things to consider. Firstly, it’s important to consider the high-quality of oil. At Hetaksh, we specialise in Essential oils that are sustainable and Natural and we ensure the purity and potency of the oil. Another thing to consider when buying Peppermint oil in bulk is the matter of purity which is often questioned. However, we ensure essential oils produced with consistent purity and quality for commercial applications. Choose Hetaksh essential if you’re interested in purchasing <strong class="cyb">Peppermint oil manufacturer</strong> for commercial use.
+            If you’re looking to buy <strong class="cyb">Peppermint Oil in bulk</strong> for commercial use, there are several things to consider. Firstly, it’s important to consider the high-quality of oil. At Hetaksh, we specialise in Essential oils that are sustainable and Natural and we ensure the purity and potency of the oil. Another thing to consider when buying Peppermint oil in bulk is the matter of purity which is often questioned. However, we ensure essential oils produced with consistent purity and quality for commercial applications. Choose Hetaksh essential if you’re interested in purchasing <strong class="cyb">Peppermint oil manufacturer</strong> for commercial use.
           </p>
         </div>
       </div>
