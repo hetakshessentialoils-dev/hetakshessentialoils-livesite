@@ -9,7 +9,7 @@ export const post: BlogPost = {
   "featuredImageUrl": "/assets/images/blog/black-seed-oil-manufacturer-india-supplier-egypt.jpg",
   "imageAlt": "Black seed oil in a glass bottle beside Nigella sativa seeds and a blue flower",
   "seoTitle": "Black Seed Oil Manufacturer in India | Bulk Supplier in Egypt",
-  "seoDescription": "Leading black seed oil manufacturer in India and bulk black seed oil supplier in Egypt. Offering cold-pressed and CO₂-extracted black seed oil with up to 20% thymoquinone for pharmaceutical, nutraceutical, cosmetic and herbal industries. MOQ 25 kg. Contact us for competitive wholesale prices.",
+  "seoDescription": "Hetaksh Essential Oils is a Black Seed Oil Manufacturer in India, offering bulk supply to Egypt with up to 20% Thymoquinone.",
   "seoKeywords": "Black Seed Oil Manufacturer in India, Black Seed Oil Supplier in Egypt, Bulk Black Seed Oil Supplier in Egypt, Black Seed Oil Wholesale Egypt, Black Seed Oil 20% Thymoquinone, Cold Pressed Black Seed Oil Egypt, CO₂ Black Seed Oil Manufacturer, Nigella Sativa Oil Supplier Egypt, Black Cumin Seed Oil Manufacturer India, Black Seed Oil Exporter to Egypt",
   "faqs": [
     {
