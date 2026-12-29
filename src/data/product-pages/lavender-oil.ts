@@ -242,7 +242,7 @@ export const page: CleanProductPage = {
       content: [
         {
           type: "paragraph",
-          text: "Tell <a href=\"/\">Hetaksh Essential Oils</a> what you are making, the aroma you want and your expected order volume. Include your destination and any specification or documentation requirements. Use the enquiry form below to request current grade options, sample availability, packaging and a quotation. The aim is straightforward: choose lavender oil that fits your product, your quality checks and your purchasing plan.",
+          text: "Tell <strong><a href=\"/\">Hetaksh Essential Oils</a></strong> what you are making, the aroma you want and your expected order volume. Include your destination and any specification or documentation requirements. Use the enquiry form below to request current grade options, sample availability, packaging and a quotation. The aim is straightforward: choose lavender oil that fits your product, your quality checks and your purchasing plan.",
         },
       ],
     },
