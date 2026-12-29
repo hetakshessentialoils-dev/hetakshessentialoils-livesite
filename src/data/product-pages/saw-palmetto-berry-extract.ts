@@ -8,7 +8,7 @@ export const landing: ProductLanding = {
   title: "Saw Palmetto Oil & Extract Manufacturer in India & Bulk Supplier in US",
   intro: [
     "Saw palmetto oil is obtained from the berries of Serenoa repens and is available for wholesale supply from the United States. The Bulk Saw Palmetto Oil & Extract has 85% fatty acid with approximately 32% lauric acid. This yellowish to reddish orange coloured oil can be extracted using the CO2 supercritical extraction process in which it gets a long chain alcohol portion of around 0.15 % to 0.35% and sterols not less than 0.2% Spray drying process is used in the extraction of Saw Palmetto Oil & Extract. The extract is delivered as a powder with purity levels of 45%, 35%, and 25% along with the excipient maltodextrin.",
-    "As a Saw Palmetto Oil Manufacturer and Bulk Supplier, we offer Saw Palmetto Oil and Powdered Extract in different grades to meet business requirements. Each product comes with relevant specifications and quality documents to help buyers select the right option.",
+    "As a Saw Palmetto Oil Manufacturer in India and Bulk Supplier in United States, we offer Saw Palmetto Oil and Powdered Extract in different grades to meet business requirements. Each product comes with relevant specifications and quality documents to help buyers select the right option.",
   ],
   packaging: "Available packaging: 25 kg and 180 kg HDPE or GI drums",
   formTitle: "Contact us for Saw Palmetto Oil Enquiries",
@@ -115,7 +115,7 @@ export const landing: ProductLanding = {
 
 export const faqs: FaqItem[] = [
   {
-    question: "Do you manufacture Saw Palmetto Oil in India and supply it to the USA?",
+    question: "Do you manufacturer Saw Palmetto Oil in India and supply it to the USA?",
     answer: "Yes, we manufacture Saw Palmetto Oil in India and offer bulk supply to nutraceutical, pharmaceutical, and personal care companies across the USA.",
   },
   {
