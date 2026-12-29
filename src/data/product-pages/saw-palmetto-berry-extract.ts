@@ -115,8 +115,8 @@ export const landing: ProductLanding = {
 
 export const faqs: FaqItem[] = [
   {
-    question: "Who is a reliable Saw Palmetto Oil Manufacturer and Supplier in India?",
-    answer: "Hetaksh Essential Oils is a Saw Palmetto Oil Manufacturer and Supplier in India, offering bulk quantities of Saw Palmetto Oil and Berry Extract for domestic and international buyers.",
+    question: "Do you manufacture Saw Palmetto Oil in India and supply it to the USA?",
+    answer: "Yes, we manufacture Saw Palmetto Oil in India and offer bulk supply to nutraceutical, pharmaceutical, and personal care companies across the USA.",
   },
   {
     question: "What types of Saw Palmetto Berry Extract are available?",
