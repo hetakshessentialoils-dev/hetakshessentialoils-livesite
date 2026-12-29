@@ -87,7 +87,7 @@ export const page: CleanProductPage = {
         },
         {
           type: "paragraph",
-          text: "<b>Flowering tops → Preparation → Steam distillation → Condensation → Oil separation → Quality review → Packing</b>",
+          text: "<picture style=\"display:block;margin:24px 0\"><source media=\"(max-width: 767px)\" srcset=\"/assets/images/products/Essential-Oils/lavender-distillation-process-mobile.svg\" width=\"440\" height=\"1110\"><img src=\"/assets/images/products/Essential-Oils/lavender-distillation-process.svg\" width=\"1400\" height=\"360\" alt=\"Lavender oil production: flowering tops → preparation → steam distillation → condensation → oil separation → quality review → packing\" loading=\"lazy\" decoding=\"async\" style=\"display:block;width:100%;height:auto\"></picture>",
         },
         {
           type: "list",
