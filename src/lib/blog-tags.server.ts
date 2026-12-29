@@ -3,7 +3,7 @@ import "server-only";
 import { getAllBlogPosts, getAllTagSlugsFromApi, getPostsByTagSlug } from "@/lib/blog-api.server";
 import type { BlogPost } from "@/lib/types";
 import { decodeHtmlEntities } from "@/lib/decode-html";
-import { BLOG_POSTS } from "@/data/blogs";
+import { BLOG_POSTS, CODE_PUBLISHED_BLOG_POSTS } from "@/data/blogs";
 
 export function tagToSlug(tag: string): string {
   return decodeHtmlEntities(tag)
@@ -19,10 +19,9 @@ export function tagToSlug(tag: string): string {
 
 export async function getAllTagSlugs(): Promise<string[]> {
   const fromApi = await getAllTagSlugsFromApi();
-  if (fromApi?.length) return fromApi;
-
-  const slugs = new Set<string>();
-  for (const post of BLOG_POSTS) {
+  const slugs = new Set<string>(fromApi || []);
+  const posts = fromApi?.length ? CODE_PUBLISHED_BLOG_POSTS : BLOG_POSTS;
+  for (const post of posts) {
     for (const tag of post.tags || []) {
       const slug = tagToSlug(tag);
       if (slug) slugs.add(slug);
