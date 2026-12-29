@@ -69,13 +69,13 @@ function Documents({ coa, msds }: { coa?: string; msds?: string }) {
     <div className={styles.documents}>
       {coa && (
         <a href={coa} target="_blank" rel="noopener noreferrer">
-          <i className="fa fa-file-text-o" aria-hidden="true" /> View COA{" "}
+          <i className="fa fa-file-text-o" aria-hidden="true" /> COA{" "}
           <span aria-hidden="true">↗︎</span>
         </a>
       )}
       {msds && (
         <a href={msds} target="_blank" rel="noopener noreferrer">
-          <i className="fa fa-file-text-o" aria-hidden="true" /> View MSDS{" "}
+          <i className="fa fa-file-text-o" aria-hidden="true" /> MSDS{" "}
           <span aria-hidden="true">↗︎</span>
         </a>
       )}
@@ -128,7 +128,22 @@ export function LavenderProductPage({ data }: { data: CleanProductPage }) {
                 Lavender <em>Oil.</em>
               </h1>
               <p className={styles.subtitle}>{data.heading}</p>
-              <Copy text={data.paragraphs[0]} />
+              <aside
+                className={styles.specCard}
+                aria-labelledby="lavender-specs"
+              >
+                <span className={styles.eyebrow}>AT A GLANCE</span>
+                <h2 id="lavender-specs">Product specifications</h2>
+                <dl>
+                  {data.specs?.map((spec) => (
+                    <div key={spec.label}>
+                      <dt>{spec.label}</dt>
+                      <dd>{spec.value}</dd>
+                    </div>
+                  ))}
+                </dl>
+                <Documents coa={data.coa} msds={data.msds} />
+              </aside>
               <div className={styles.actions}>
                 <a className={styles.primary} href="#enquire">
                   Request a quote <span aria-hidden="true">↗︎</span>
@@ -199,24 +214,11 @@ export function LavenderProductPage({ data }: { data: CleanProductPage }) {
               01 / GET TO KNOW THE INGREDIENT
             </span>
             <h2>{overview?.title}</h2>
-            {data.paragraphs.slice(1).map((text) => (
+            {data.paragraphs.map((text) => (
               <Copy key={text} text={text} />
             ))}
             <Blocks blocks={overview?.content ?? []} />
           </div>
-          <aside className={styles.specCard} aria-labelledby="lavender-specs">
-            <span className={styles.eyebrow}>AT A GLANCE</span>
-            <h2 id="lavender-specs">Product specifications</h2>
-            <dl>
-              {data.specs?.map((spec) => (
-                <div key={spec.label}>
-                  <dt>{spec.label}</dt>
-                  <dd>{spec.value}</dd>
-                </div>
-              ))}
-            </dl>
-            <Documents coa={data.coa} msds={data.msds} />
-          </aside>
         </section>
 
         {sections.slice(1, 7).map((item, offset) => {

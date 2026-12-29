@@ -667,3 +667,58 @@
     border: 0;
   }
 }
+
+/* Specifications lead the hero; document colours match the supplied reference. */
+.heroCopy .specCard {
+  margin: 24px 0;
+  background: #fff;
+  padding: 22px 26px;
+}
+.heroCopy .specCard dl {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 24px;
+}
+.heroCopy .specCard h2 {
+  font-size: 23px;
+}
+.overview {
+  display: block;
+}
+.reading {
+  max-width: 940px;
+}
+.documents a {
+  min-width: 124px;
+  min-height: 53px;
+  justify-content: center;
+  border: 0;
+  border-radius: 0;
+  color: #fff;
+  font-weight: 700;
+  font-size: 14px;
+  background: #295f54;
+}
+.documents a[href*="MSDS"] {
+  background: #f9b900;
+  color: #fff;
+}
+.documents a:hover {
+  filter: brightness(0.92);
+  color: #fff;
+}
+.documents a i,
+.documents a span {
+  display: none;
+}
+@media (max-width: 767px) {
+  .heroCopy .specCard {
+    padding: 20px;
+  }
+  .heroCopy .specCard dl {
+    grid-template-columns: 1fr;
+  }
+  .overview {
+    display: block;
+  }
+}
