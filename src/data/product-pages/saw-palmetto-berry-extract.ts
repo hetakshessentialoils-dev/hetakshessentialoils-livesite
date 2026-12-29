@@ -116,7 +116,7 @@ export const landing: ProductLanding = {
 export const faqs: FaqItem[] = [
   {
     question: "Do you manufacturer Saw Palmetto Oil in India and supply it to the USA?",
-    answer: "Yes, we manufacture Saw Palmetto Oil in India and offer bulk supply to nutraceutical, pharmaceutical, and personal care companies across the USA.",
+    answer: "Yes, we manufacturer Saw Palmetto Oil in India and offer bulk supply to nutraceutical, pharmaceutical, and personal care companies across the USA.",
   },
   {
     question: "What types of Saw Palmetto Berry Extract are available?",
