@@ -45,8 +45,8 @@ export const post: BlogPost = {
   "publishedDateDisplay": "29th December 2026",
   "tags": [
     "Black Seed Oil Manufacturer in India",
+    "Black Seed Oil Manufacturer in Egypt",
     "Black Seed Oil Supplier in Egypt",
-    "Bulk Black Seed Oil Supplier in Egypt",
     "Black Seed Oil Wholesale Egypt",
     "Black Seed Oil 20% Thymoquinone",
     "Cold Pressed Black Seed Oil Egypt",
