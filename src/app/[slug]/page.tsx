@@ -4,6 +4,7 @@ import { getCategories, getCategory, getProduct, getProducts } from "@/lib/api";
 import { Breadcrumbs, FAQSection } from "@/components/FAQSection";
 import { JsonLd } from "@/components/JsonLd";
 import { CleanProductPage } from "@/components/CleanProductPage";
+import { LavenderProductPage } from "@/components/LavenderProductPage";
 import { ProductLanding } from "@/components/ProductLanding";
 import { RawProductPage } from "@/components/RawProductPage";
 import { DEFAULT_FAQS } from "@/lib/constants";
@@ -333,7 +334,7 @@ async function ProductDetailPage({ slug }: { slug: string }) {
       <>
         <JsonLd data={breadcrumbJsonLd(breadcrumbs)} />
         {faqs?.length ? <JsonLd data={faqJsonLd(faqs)} /> : null}
-        <CleanProductPage data={cleanPage} />
+        {slug === "lavender-oil" ? <LavenderProductPage data={cleanPage} /> : <CleanProductPage data={cleanPage} />}
       </>
     );
   }
