@@ -75,7 +75,7 @@ export default async function BlogPostPage({
                       <a href="/blog">Blog</a>
                     </li>
                   </ul>
-                  <div dangerouslySetInnerHTML={{ __html: post.content }} />
+                  <div className="blog-article-content" dangerouslySetInnerHTML={{ __html: post.content }} />
                 </div>
               </div>
             </div>

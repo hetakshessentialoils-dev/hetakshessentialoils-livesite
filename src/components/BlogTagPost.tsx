@@ -39,7 +39,7 @@ export function BlogTagPost({ post }: { post: BlogPost }) {
       </div>
 
       <div className="blog-description news-details__content">
-        <div dangerouslySetInnerHTML={{ __html: stripLeadingBreaks(post.content) }} />
+        <div className="blog-article-content" dangerouslySetInnerHTML={{ __html: stripLeadingBreaks(post.content) }} />
       </div>
     </article>
   );
