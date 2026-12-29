@@ -1,4 +1,5 @@
 import type { BlogPost } from "@/lib/types";
+import { post as blackSeedOilManufacturerIndiaSupplierEgypt } from "./black-seed-oil-manufacturer-india-supplier-egypt";
 import { post as boisDeRoseOilWholesaleSBulkSupplyForGlobalIndustries } from "./bois-de-rose-oil-wholesale-s-bulk-supply-for-global-industries";
 import { post as calendulaOilInBulkSupplyByABulkManufacturer } from "./calendula-oil-in-bulk-supply-by-a-bulk-manufacturer";
 import { post as lemongrassOilABurstOfCitrusThatDefinesFreshnessInFormulations } from "./lemongrass-oil-a-burst-of-citrus-that-defines-freshness-in-formulations";
@@ -39,7 +40,14 @@ import { post as essentialOilsBulkWholesaleAndManufacturersSuppliersInCalifornia
 import { post as essentialOilBulkSuppliersInNewJerseyUsa } from "./essential-oil-bulk-suppliers-in-new-jersey-usa";
 import { post as garlicOilHighAllicinBulkManufacturerSupplierInUsa } from "./garlic-oil-high-allicin-bulk-manufacturer-supplier-in-usa";
 
+// New posts published through Git must remain visible when the blog API is enabled.
+// Older imported posts below remain the fallback for the API-managed archive.
+export const CODE_PUBLISHED_BLOG_POSTS: BlogPost[] = [
+  blackSeedOilManufacturerIndiaSupplierEgypt,
+];
+
 export const BLOG_POSTS: BlogPost[] = [
+  ...CODE_PUBLISHED_BLOG_POSTS,
   boisDeRoseOilWholesaleSBulkSupplyForGlobalIndustries,
   calendulaOilInBulkSupplyByABulkManufacturer,
   lemongrassOilABurstOfCitrusThatDefinesFreshnessInFormulations,
